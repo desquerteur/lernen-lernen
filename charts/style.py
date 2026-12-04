@@ -8,6 +8,7 @@
 """
 from pathlib import Path
 import matplotlib
+matplotlib.rcParams["svg.hashsalt"] = "lernen-lernen"
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -64,5 +65,5 @@ def save(fig, name):
     FIG.mkdir(exist_ok=True)
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     for ext in ("svg", "pdf", "png"):
-        fig.savefig(FIG / f"{name}.{ext}", bbox_inches="tight", facecolor=C["paper"])
+        fig.savefig(FIG / f"{name}.{ext}", bbox_inches="tight", facecolor=C["paper"], metadata=meta if ext in ("svg", "pdf") else None)
     plt.close(fig)
