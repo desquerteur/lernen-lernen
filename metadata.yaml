@@ -1,0 +1,16 @@
+# Book metadata – used by build.py for the PDF cover/imprint and the web edition.
+title: Lernen lernen
+subtitle: Das Nachschlagewerk für Lernen, Schlaf und Zeit
+author: desquerteur
+lang: de-DE
+rights: "© 2026 desquerteur. Text und Diagramme: alle Rechte beim Autor, sofern nicht anders angegeben."
+disclaimer: >-
+  Dieses Buch ersetzt keine ärztliche Beratung. Wenn du über Wochen schlecht
+  schläfst, tagsüber ständig müde bist oder dir Sorgen um deine Gesundheit machst,
+  sprich mit einer Ärztin oder einem Arzt.
+colophon: >-
+  Gesetzt in Source Serif 4 und Source Sans 3 (SIL Open Font License).
+  Zitierstil: APA 7th edition (Citation Style Language, CC BY-SA 3.0).
+  Gebaut mit Pandoc und Typst aus Markdown-Quellen.
+link-citations: true
+reference-section-title: Quellen

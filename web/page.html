@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="author" content="{{author}}">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="assets/fonts/SourceSerif4-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>(function(){try{var q=location.search.match(/[?&]theme=(light|dark)/);var t=q?q[1]:localStorage.getItem("ll-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-{{kind}}">
+<a class="skip-link" href="#content">Zum Inhalt springen</a>
+<header class="topbar">
+  <button class="nav-toggle" type="button" aria-controls="sidebar" aria-expanded="false">Inhalt</button>
+  <a class="brand" href="index.html">{{book_title}}</a>
+  <div class="search" role="search">
+    <input id="search" type="search" placeholder="Suchen …" autocomplete="off" aria-label="Im Buch suchen" aria-controls="search-results">
+    <div id="search-results" class="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-toggle" type="button" aria-label="Hell oder dunkel">Dunkel</button>
+</header>
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="Inhaltsverzeichnis">
+    {{sidebar}}
+  </nav>
+  <main id="content" class="content" tabindex="-1">
+    {{content}}
+    <nav class="pager" aria-label="Kapitel">{{pager}}</nav>
+    <footer class="site-footer">{{book_title}} · {{author}}</footer>
+  </main>
+</div>
+<div class="cite-pop" role="tooltip" hidden></div>
+<script src="assets/search-index.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
