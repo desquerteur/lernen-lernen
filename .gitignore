@@ -3,3 +3,4 @@ source/
 web/node_modules/
 __pycache__/
 *.pyc
+figures/
