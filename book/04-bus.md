@@ -20,22 +20,22 @@ Vielleicht denkst du jetzt: Im Bus schlafen, das macht doch eh jeder. Stimmt. Ab
 
 ### Was die NASA über Nickerchen im Cockpit herausgefunden hat {#bus-nasa}
 
-Die beste Studie zum Thema „kurz schlafen, während man unterwegs ist" kommt ausgerechnet aus der Luftfahrt. Piloten auf Langstreckenflügen haben ein ähnliches Problem wie Schüler am Morgen: zu wenig Schlaf, aber danach eine Phase, in der sie voll da sein müssen, nämlich beim Landeanflug.
+Die beste Studie zum Thema „kurz schlafen, während man unterwegs ist“ kommt ausgerechnet aus der Luftfahrt. Piloten auf Langstreckenflügen haben ein ähnliches Problem wie Schüler am Morgen: zu wenig Schlaf, aber danach eine Phase, in der sie voll da sein müssen, nämlich beim Landeanflug.
 
 ::: studie
 **NASA-Cockpitstudie** [@rosekind1994crew]
 
-- **Wer:** 21 Besatzungsmitglieder auf Langstreckenflügen. 12 davon bildeten die „Rest Group", die während des ruhigen Reiseflugs eine geplante 40-minütige Ruhepause im Cockpitsitz bekam. Die anderen 9 flogen ganz normal weiter (Kontrollgruppe).
+- **Wer:** 21 Besatzungsmitglieder auf Langstreckenflügen. 12 davon bildeten die „Rest Group“, die während des ruhigen Reiseflugs eine geplante 40-minütige Ruhepause im Cockpitsitz bekam. Die anderen 9 flogen ganz normal weiter (Kontrollgruppe).
 - **Was herauskam:** Die Piloten mit Ruhepause schliefen bei **93 Prozent** der Gelegenheiten tatsächlich ein. Im Schnitt brauchten sie **5,6 Minuten** zum Einschlafen und schliefen **25,8 Minuten**.
 - **Wirkung:** Das Nickerchen ging mit besserer körperlicher Wachheit und besserer Reaktionsleistung einher als in der Kontrollgruppe, und zwar bis in den Sinkflug und die Landung hinein. Den Nachtschlaf im Hotel danach hat es nicht verschlechtert.
 - **Grenzen:** Kleine Gruppe, erwachsene Berufspiloten, Cockpitsitz statt Busbank. Die Studie zeigt, dass kurzer Schlaf im Sitzen funktionieren kann, nicht, dass er im Bus genauso gut wirkt.
 :::
 
-Ein Detail, das oft falsch weitererzählt wird: Es heißt manchmal, „21 Piloten" hätten ein Nickerchen gemacht. Tatsächlich waren 21 Personen in der Studie, aber nur 12 davon hatten die Ruhepause. Das ändert nichts an der Aussage, zeigt aber, wie schnell Zahlen beim Weitererzählen verrutschen. Genau deswegen stehen in diesem Buch überall Quellen.
+Ein Detail, das oft falsch weitererzählt wird: Es heißt manchmal, „21 Piloten“ hätten ein Nickerchen gemacht. Tatsächlich waren 21 Personen in der Studie, aber nur 12 davon hatten die Ruhepause. Das ändert nichts an der Aussage, zeigt aber, wie schnell Zahlen beim Weitererzählen verrutschen. Genau deswegen stehen in diesem Buch überall Quellen.
 
 Was ich aus der NASA-Studie mitnehme:
 
-1. **Ein geplantes Zeitfenster wirkt.** Die Piloten wussten, wann sie schlafen dürfen. Im Bus ist das ähnlich: Wenn du dir vornimmst, „von der zweiten bis zur fünften Haltestelle schlafe ich", klappt es besser als ein zufälliges Wegdösen.
+1. **Ein geplantes Zeitfenster wirkt.** Die Piloten wussten, wann sie schlafen dürfen. Im Bus ist das ähnlich: Wenn du dir vornimmst, „von der zweiten bis zur fünften Haltestelle schlafe ich“, klappt es besser als ein zufälliges Wegdösen.
 2. **Man schläft nicht die ganze Zeit.** Von 40 Minuten Gelegenheit waren im Schnitt knapp 26 Minuten Schlaf. Im Bus mit Kurven, Durchsagen und Leuten, die einsteigen, eher weniger.
 3. **Der Nutzen kommt später.** Das Nickerchen hat nicht nur direkt danach geholfen, sondern in der kritischen Phase am Ende des Fluges. Für dich ist das die erste und zweite Unterrichtsstunde.
 
@@ -86,7 +86,7 @@ Im Bus schläft man im Sitzen, und das ist ehrlich gesagt nicht ideal. Wie groß
 - **Wer:** 6 gesunde Erwachsene, jede Person in drei Bedingungen. Nachts durften sie nur 4 Stunden im Bett schlafen, am Nachmittag hatten sie 4 Stunden Schlafgelegenheit in einem Sitz.
 - **Was verändert wurde:** nur der Winkel der Rückenlehne: 20° (aufrecht), 40° (zurückgelehnt) oder 90° (flach). Der Schlaf wurde mit Polysomnografie gemessen, also mit Messung der Hirnströme.
 - **Ergebnis:** Im aufrechten Sitz gab es im Vergleich zum flachen Sitz **29 % weniger Schlaf insgesamt, 30 % weniger Tiefschlaf und 79 % weniger REM-Schlaf**. Zurückgelehnt war fast so gut wie flach, nur der REM-Schlaf lag 37 % niedriger.
-- **Warum:** Die Autoren nennen zwei Gründe. Erstens ist es schwer, den Kopf im aufrechten Sitzen in einer bequemen Position zu halten, vor allem im REM-Schlaf, wenn die Muskeln fast komplett entspannt sind. Zweitens hält eine aufrechte Haltung den Körper in einem etwas aktiveren, „wacheren" Zustand.
+- **Warum:** Die Autoren nennen zwei Gründe. Erstens ist es schwer, den Kopf im aufrechten Sitzen in einer bequemen Position zu halten, vor allem im REM-Schlaf, wenn die Muskeln fast komplett entspannt sind. Zweitens hält eine aufrechte Haltung den Körper in einem etwas aktiveren, „wacheren“ Zustand.
 - **Grenzen:** Nur 6 Personen und lange Schlafphasen von 4 Stunden. Für 20 Minuten im Bus sind die Zahlen ein Hinweis, keine genaue Vorhersage.
 :::
 
@@ -155,7 +155,7 @@ So sieht meine Routine für eine 40-minütige Fahrt am Morgen aus. Bei kürzeren
 
 Zwei Dinge, die mir wichtig sind:
 
-- **Der Wecker ist nicht verhandelbar.** „Ich wach eh auf, wenn wir ankommen" funktioniert so lange, bis du einmal bis zur Endhaltestelle fährst.
+- **Der Wecker ist nicht verhandelbar.** „Ich wach eh auf, wenn wir ankommen“ funktioniert so lange, bis du einmal bis zur Endhaltestelle fährst.
 - **Am Nachmittag vorsichtig.** Wenn du nach einem Schlaf im Heimbus abends schlechter einschläfst, lass ihn weg und nutze die Fahrt zum Lernen. Ein Nickerchen soll deinen Nachtschlaf ergänzen, nicht ersetzen.
 
 ::: probieren
@@ -243,9 +243,9 @@ Daraus ergeben sich ein paar einfache Regeln:
 
 ### Was im Bus wirklich gut funktioniert {#bus-was-funktioniert}
 
-Wenn Lesen schwierig ist, muss man anders lernen. Zum Glück sind die besten Lernmethoden ohnehin nicht „Lesen", sondern **Abrufen**: Du versuchst, etwas aus dem Gedächtnis zu holen, ohne nachzuschauen. Warum das so gut wirkt, steht in [Kapitel 2](#lernmethoden). Fürs Abrufen musst du nichts ansehen. Du kannst dabei aus dem Fenster schauen.
+Wenn Lesen schwierig ist, muss man anders lernen. Zum Glück sind die besten Lernmethoden ohnehin nicht „Lesen“, sondern **Abrufen**: Du versuchst, etwas aus dem Gedächtnis zu holen, ohne nachzuschauen. Warum das so gut wirkt, steht in [Kapitel 2](#lernmethoden). Fürs Abrufen musst du nichts ansehen. Du kannst dabei aus dem Fenster schauen.
 
-**1. Abruffragen im Kopf.** Schreib dir zu Hause auf einen Zettel oder ins Handy 5 bis 10 Fragen zum Stoff, zum Beispiel: „Was ist das Ohmsche Gesetz und wann gilt es nicht?" oder „Nenne die drei Phasen von ...". Im Bus schaust du dir *eine* Frage kurz an, dann gehst du mit dem Blick nach draußen und beantwortest sie im Kopf, so ausführlich du kannst. Erst danach prüfst du die Lösung. Das ist Active Recall, und es ist reisekrankheitsfreundlich, weil du fast die ganze Zeit aus dem Fenster schaust.
+**1. Abruffragen im Kopf.** Schreib dir zu Hause auf einen Zettel oder ins Handy 5 bis 10 Fragen zum Stoff, zum Beispiel: „Was ist das Ohmsche Gesetz und wann gilt es nicht?“ oder „Nenne die drei Phasen von ...“. Im Bus schaust du dir *eine* Frage kurz an, dann gehst du mit dem Blick nach draußen und beantwortest sie im Kopf, so ausführlich du kannst. Erst danach prüfst du die Lösung. Das ist Active Recall, und es ist reisekrankheitsfreundlich, weil du fast die ganze Zeit aus dem Fenster schaust.
 
 **2. Blurting im Kopf.** Nimm dir ein Thema der letzten Stunde und erzähl dir selbst in Gedanken alles, was du darüber weißt. Am Nachmittag im Heimbus ist das perfekt, weil der Stoff noch frisch ist. Was dir nicht einfällt, schaust du zu Hause nach. Genau das sind die Stellen, die du noch nicht kannst.
 
@@ -297,7 +297,7 @@ Meine Regeln:
 
 ## Dein Busplan {#bus-dein-plan}
 
-Zum Schluss alles in einem Plan, den du in die Vorlage „Lern- und Schlafplan" am Ende des Buches übernehmen kannst:
+Zum Schluss alles in einem Plan, den du in die Vorlage „Lern- und Schlafplan“ am Ende des Buches übernehmen kannst:
 
 1. **Rechne nach:** Wie lange ist deine Fahrt? Wie viele Stunden sind das pro Jahr? (Rechner oben)
 2. **Entscheide pro Fahrt:** Morgen schlafen oder lernen? Nachmittag lernen oder Pause? (Tabelle oben)

@@ -10,7 +10,7 @@ Dieses Kapitel ist wie eine Werkzeugkiste aufgebaut. Du musst nicht alles gleich
 
 ## Schritt 1: Die Zeitinventur {#zeit-inventur}
 
-Bevor du deine Zeit planst, musst du wissen, wo sie hingeht. Die meisten schätzen das ziemlich falsch. Man unterschätzt, wie lange Essen, Duschen, Herumräumen oder „nur kurz Handy" dauern, und überschätzt, wie lange man wirklich lernt.
+Bevor du deine Zeit planst, musst du wissen, wo sie hingeht. Die meisten schätzen das ziemlich falsch. Man unterschätzt, wie lange Essen, Duschen, Herumräumen oder „nur kurz Handy“ dauern, und überschätzt, wie lange man wirklich lernt.
 
 So machst du eine Zeitinventur:
 
@@ -23,7 +23,7 @@ Eine Woche hat 168 Stunden. Hier ist eine Beispielrechnung, wie die bei einem Sc
 
 ![Beispiel: Wohin die 168 Stunden einer Schulwoche gehen. Eigene Beispielrechnung mit den Annahmen aus dem Text.](figures/zeit-wochenbudget.svg){#fig:zeit-wochenbudget width=90%}
 
-Rechnerisch bleiben da **über 34 Stunden pro Woche frei**, also fast 5 Stunden pro Tag. Warum fühlt es sich dann nicht so an? Weil diese Zeit in vielen kleinen Stücken herumliegt: 15 Minuten hier, 20 Minuten da. Und weil ein großer Teil davon unbemerkt im Handy verschwindet. Die Zeitinventur macht das sichtbar. Viele erschrecken bei der Kategorie „Handy ohne Ziel". Das ist kein Grund für ein schlechtes Gewissen, sondern die wertvollste Information der ganzen Woche: Dort liegt die Zeit, die du für Freunde und Hobbys zurückholen kannst.
+Rechnerisch bleiben da **über 34 Stunden pro Woche frei**, also fast 5 Stunden pro Tag. Warum fühlt es sich dann nicht so an? Weil diese Zeit in vielen kleinen Stücken herumliegt: 15 Minuten hier, 20 Minuten da. Und weil ein großer Teil davon unbemerkt im Handy verschwindet. Die Zeitinventur macht das sichtbar. Viele erschrecken bei der Kategorie „Handy ohne Ziel“. Das ist kein Grund für ein schlechtes Gewissen, sondern die wertvollste Information der ganzen Woche: Dort liegt die Zeit, die du für Freunde und Hobbys zurückholen kannst.
 
 ::: probieren
 **Eine Woche Zeitinventur**
@@ -43,27 +43,27 @@ Trag eine Woche lang jede halbe Stunde ein, was du gemacht hast. Am Sonntag: Sum
 
 Das ist das Werkzeug in diesem Kapitel mit der besten Forschung dahinter, und es ist fast lächerlich einfach.
 
-Statt dir vorzunehmen „Ich lerne heute Mathe" (ein Ziel), legst du fest, **wann, wo und wie** du es machst, in der Form:
+Statt dir vorzunehmen „Ich lerne heute Mathe“ (ein Ziel), legst du fest, **wann, wo und wie** du es machst, in der Form:
 
 > **Wenn** [Situation], **dann** [Handlung].
 
 Zum Beispiel:
 
-- „**Wenn** ich nach dem Heimkommen meine Jause gegessen habe, **dann** lege ich das Handy in die Küche und rechne 25 Minuten Mathe-Übungen."
-- „**Wenn** ich am Morgen in den Bus einsteige, **dann** stelle ich den Wecker auf 28 Minuten und schlafe."
-- „**Wenn** ich merke, dass ich zum dritten Mal Instagram aufmache, **dann** stehe ich auf und trinke ein Glas Wasser."
+- „**Wenn** ich nach dem Heimkommen meine Jause gegessen habe, **dann** lege ich das Handy in die Küche und rechne 25 Minuten Mathe-Übungen.“
+- „**Wenn** ich am Morgen in den Bus einsteige, **dann** stelle ich den Wecker auf 28 Minuten und schlafe.“
+- „**Wenn** ich merke, dass ich zum dritten Mal Instagram aufmache, **dann** stehe ich auf und trinke ein Glas Wasser.“
 
 In der Psychologie heißt das **Implementation Intention**, auf Deutsch etwa Durchführungsvorsatz. Peter Gollwitzer und Paschal Sheeran haben dazu 2006 eine Meta-Analyse veröffentlicht [@gollwitzer2006implementation]. Über **94 unabhängige Tests** hinweg verbesserten Wenn-dann-Pläne das Erreichen von Zielen mit einer Effektstärke von **d = 0,65**. Das gilt in der Psychologie als mittlerer bis großer Effekt.
 
-Was heißt „d = 0,65"? Grob gesagt: Wenn du eine Gruppe mit Wenn-dann-Plänen und eine Gruppe nur mit Zielen vergleichst, liegt die durchschnittliche Person mit Plan besser als etwa drei Viertel der Personen ohne Plan. Für eine Methode, die zwei Minuten dauert, ist das enorm.
+Was heißt „d = 0,65“? Grob gesagt: Wenn du eine Gruppe mit Wenn-dann-Plänen und eine Gruppe nur mit Zielen vergleichst, liegt die durchschnittliche Person mit Plan besser als etwa drei Viertel der Personen ohne Plan. Für eine Methode, die zwei Minuten dauert, ist das enorm.
 
-Warum funktioniert das? Laut der Meta-Analyse macht der Plan zwei Dinge. Erstens fällt dir die Situation („nach der Jause") stärker auf, sie springt dir quasi ins Auge. Zweitens läuft die Handlung danach automatischer ab, du musst nicht mehr jedes Mal neu entscheiden. Und Entscheidungen sind genau die Stelle, an der Aufschieben passiert.
+Warum funktioniert das? Laut der Meta-Analyse macht der Plan zwei Dinge. Erstens fällt dir die Situation („nach der Jause“) stärker auf, sie springt dir quasi ins Auge. Zweitens läuft die Handlung danach automatischer ab, du musst nicht mehr jedes Mal neu entscheiden. Und Entscheidungen sind genau die Stelle, an der Aufschieben passiert.
 
 Tipps für gute Wenn-dann-Pläne:
 
-- **Die Situation muss eindeutig sein.** „Wenn ich Zeit habe" ist keine Situation. „Wenn ich um 16:30 vom Bus nach Hause komme" schon.
-- **Die Handlung muss klein und konkret sein.** Nicht „lernen", sondern „die 10 Vokabelkarten von gestern abfragen".
-- **Plane auch für Hindernisse.** „Wenn mich jemand zum Zocken einlädt, während ich lerne, dann sage ich: ‚In 30 Minuten bin ich dabei.'"
+- **Die Situation muss eindeutig sein.** „Wenn ich Zeit habe“ ist keine Situation. „Wenn ich um 16:30 vom Bus nach Hause komme“ schon.
+- **Die Handlung muss klein und konkret sein.** Nicht „lernen“, sondern „die 10 Vokabelkarten von gestern abfragen“.
+- **Plane auch für Hindernisse.** „Wenn mich jemand zum Zocken einlädt, während ich lerne, dann sage ich: ‚In 30 Minuten bin ich dabei.'“
 - **Aufschreiben.** In den Wochenplan oder als Notiz am Handy.
 
 ::: kurz
@@ -109,16 +109,16 @@ Vielleicht kennst du die **Eisenhower-Matrix**: Man teilt Aufgaben nach zwei Fra
 
 : Die Eisenhower-Matrix als einfache Entscheidungshilfe {#tbl:eisenhower}
 
-Die Matrix ist keine wissenschaftlich getestete Methode, sondern eine **Faustregel**. Trotzdem gibt es Forschung, die erklärt, warum sie nützlich ist. In fünf Experimenten haben Forscher gezeigt, dass Menschen Aufgaben bevorzugen, die sich dringend *anfühlen*, also mit einer kurzen Frist, selbst wenn eine andere Aufgabe objektiv mehr bringen würde [@zhu2018urgency]. Sie nannten das den **„Mere Urgency Effect"**, den Effekt der bloßen Dringlichkeit. Besonders stark war er bei Leuten, die sich selbst als sehr beschäftigt einschätzen. Und er wurde schwächer, wenn man die Leute im Moment der Entscheidung daran erinnerte, was die Aufgaben jeweils bringen.
+Die Matrix ist keine wissenschaftlich getestete Methode, sondern eine **Faustregel**. Trotzdem gibt es Forschung, die erklärt, warum sie nützlich ist. In fünf Experimenten haben Forscher gezeigt, dass Menschen Aufgaben bevorzugen, die sich dringend *anfühlen*, also mit einer kurzen Frist, selbst wenn eine andere Aufgabe objektiv mehr bringen würde [@zhu2018urgency]. Sie nannten das den **„Mere Urgency Effect“**, den Effekt der bloßen Dringlichkeit. Besonders stark war er bei Leuten, die sich selbst als sehr beschäftigt einschätzen. Und er wurde schwächer, wenn man die Leute im Moment der Entscheidung daran erinnerte, was die Aufgaben jeweils bringen.
 
-Genau das macht die Matrix: Sie zwingt dich, kurz innezuhalten und zu fragen, was eine Aufgabe eigentlich *bringt*. Für die Schule ist das wichtigste Feld rechts oben: wichtig, aber noch nicht dringend. Lernen für eine Schularbeit in zwei Wochen fühlt sich nie dringend an, bis zum Abend davor. Wer dieses Feld in den Wochenplan einträgt, hat später viel weniger „sofort erledigen".
+Genau das macht die Matrix: Sie zwingt dich, kurz innezuhalten und zu fragen, was eine Aufgabe eigentlich *bringt*. Für die Schule ist das wichtigste Feld rechts oben: wichtig, aber noch nicht dringend. Lernen für eine Schularbeit in zwei Wochen fühlt sich nie dringend an, bis zum Abend davor. Wer dieses Feld in den Wochenplan einträgt, hat später viel weniger „sofort erledigen“.
 
-Eine einfache Frage, die ich mir stelle: **„Was bringt mir das in einer Woche noch?"** Eine beantwortete Nachricht: wahrscheinlich nichts. 30 Minuten Vokabeln: eine bessere Note.
+Eine einfache Frage, die ich mir stelle: **„Was bringt mir das in einer Woche noch?“** Eine beantwortete Nachricht: wahrscheinlich nichts. 30 Minuten Vokabeln: eine bessere Note.
 
 ::: kurz
 **Wichtig vor dringend (Eisenhower-Matrix)**
 
-- Aufgaben nach wichtig/dringend sortieren und „wichtig, aber nicht dringend" fest einplanen.
+- Aufgaben nach wichtig/dringend sortieren und „wichtig, aber nicht dringend“ fest einplanen.
 - **Evidenz:** schwach (Faustregel, aber der dahinterliegende Denkfehler ist experimentell belegt).
 - **Aufwand:** niedrig. **Ideal für:** Tage, an denen sich alles gleichzeitig dringend anfühlt.
 :::
@@ -140,28 +140,28 @@ Das Schöne an der Formel: Sie sagt dir direkt, an welchen Schrauben du drehen k
 
 | Schraube | Was du konkret tun kannst |
 |---|---|
-| Erwartung hoch | Aufgabe in kleine Schritte zerlegen. Der erste Schritt muss so klein sein, dass du ihn sicher schaffst („Heft aufschlagen, erste Aufgabe lesen"). |
-| Wert hoch | Verbinde die Aufgabe mit etwas, das dir wichtig ist („Ohne Mathe keine Elektronik-Projekte"), oder mach sie angenehmer (mit einem Freund lernen, Lieblingsplatz). |
+| Erwartung hoch | Aufgabe in kleine Schritte zerlegen. Der erste Schritt muss so klein sein, dass du ihn sicher schaffst („Heft aufschlagen, erste Aufgabe lesen“). |
+| Wert hoch | Verbinde die Aufgabe mit etwas, das dir wichtig ist („Ohne Mathe keine Elektronik-Projekte“), oder mach sie angenehmer (mit einem Freund lernen, Lieblingsplatz). |
 | Impulsivität runter | Ablenkungen *vorher* entfernen: Handy in ein anderes Zimmer, Benachrichtigungen aus, nur ein Tab offen. |
-| Verzögerung runter | Nahe Zwischenfristen setzen („Bis Mittwoch die Hälfte"), kleine Belohnung direkt nach dem Block. |
+| Verzögerung runter | Nahe Zwischenfristen setzen („Bis Mittwoch die Hälfte“), kleine Belohnung direkt nach dem Block. |
 
 : Steels Formel als Werkzeug gegen Aufschieben {#tbl:aufschieben}
 
-Der wichtigste Trick aus meiner eigenen Erfahrung ist die erste Zeile. Fast jede Aufgabe fühlt sich riesig an, solange sie „Referat machen" heißt. Sobald sie „drei Quellen zum Thema suchen und den Link in ein Dokument kopieren" heißt, fange ich an.
+Der wichtigste Trick aus meiner eigenen Erfahrung ist die erste Zeile. Fast jede Aufgabe fühlt sich riesig an, solange sie „Referat machen“ heißt. Sobald sie „drei Quellen zum Thema suchen und den Link in ein Dokument kopieren“ heißt, fange ich an.
 
 ::: kurz
 **Aufgaben klein schneiden (gegen Aufschieben)**
 
 - Mit Steels Formel prüfen, wo es hakt, und den ersten Schritt winzig machen.
 - **Evidenz:** mittel (die Faktoren hinter dem Aufschieben sind durch eine große Meta-Analyse gut belegt, die einzelnen Tipps sind daraus abgeleitet).
-- **Aufwand:** niedrig. **Ideal für:** Referate, Projekte, alles, was „groß" wirkt.
+- **Aufwand:** niedrig. **Ideal für:** Referate, Projekte, alles, was „groß“ wirkt.
 :::
 
 ## Das Handy: Was die Forschung wirklich sagt {#zeit-handy}
 
 Über kein Thema wird so viel Unsinn erzählt wie über Handys. Deshalb hier ehrlich, was belegt ist und was nicht.
 
-### Die „Brain Drain"-Studie und warum sie umstritten ist
+### Die „Brain Drain“-Studie und warum sie umstritten ist
 
 2017 erschien eine Studie, die sehr bekannt wurde [@ward2017braindrain]. In Experimenten mit knapp 800 Teilnehmenden lagen die Handys entweder auf dem Tisch, in der Tasche oder in einem anderen Raum. Die Leute schnitten bei Tests zum Arbeitsgedächtnis und zum logischen Denken schlechter ab, wenn das Handy in der Nähe war, selbst wenn es stumm oder ausgeschaltet war. Am stärksten war der Effekt bei Leuten, die besonders abhängig von ihrem Handy waren. Die Erklärung der Autoren: Ein Teil deines Gehirns ist damit beschäftigt, *nicht* ans Handy zu denken.
 
@@ -175,15 +175,15 @@ Das ehrliche Fazit: Dass ein Handy, das einfach nur still neben dir liegt, dich 
 
 ### Benachrichtigungen sind das eigentliche Problem
 
-Ganz anders sieht es aus, wenn das Handy *etwas tut*. In einem Experiment bekamen Studierende während einer Aufgabe, die Konzentration verlangte, Anrufe oder Nachrichten auf ihr eigenes Handy. Sie durften nicht rangehen [@stothart2015notification]. Trotzdem machten sie deutlich mehr Fehler. Und zwar ungefähr so viele, wie wenn man tatsächlich telefoniert oder schreibt. Die Erklärung: Schon der kurze Ton oder die Vibration lösen Gedanken aus („Wer war das? Was will der?"), und diese Gedanken fressen Aufmerksamkeit.
+Ganz anders sieht es aus, wenn das Handy *etwas tut*. In einem Experiment bekamen Studierende während einer Aufgabe, die Konzentration verlangte, Anrufe oder Nachrichten auf ihr eigenes Handy. Sie durften nicht rangehen [@stothart2015notification]. Trotzdem machten sie deutlich mehr Fehler. Und zwar ungefähr so viele, wie wenn man tatsächlich telefoniert oder schreibt. Die Erklärung: Schon der kurze Ton oder die Vibration lösen Gedanken aus („Wer war das? Was will der?“), und diese Gedanken fressen Aufmerksamkeit.
 
-Dazu kommt das, was du ohnehin weißt: Wer beim Lernen „nur kurz" aufs Handy schaut, ist selten nach einer Minute zurück.
+Dazu kommt das, was du ohnehin weißt: Wer beim Lernen „nur kurz“ aufs Handy schaut, ist selten nach einer Minute zurück.
 
 **Was ich daraus mache:**
 
-- **Benachrichtigungen aus** während der Lernblöcke: Fokus-Modus, Flugmodus oder „Nicht stören". Das ist am besten belegt und kostet nichts.
+- **Benachrichtigungen aus** während der Lernblöcke: Fokus-Modus, Flugmodus oder „Nicht stören“. Das ist am besten belegt und kostet nichts.
 - **Handy außer Reichweite**, zum Beispiel in einem anderen Zimmer. Nicht, weil die bloße Anwesenheit sicher schadet, sondern weil du es dann nicht aus Gewohnheit in die Hand nimmst. Schaden kann es auf keinen Fall.
-- **Handyzeit bewusst einplanen**, statt sie zu verbieten. 30 Minuten Social Media nach dem Lernblock als Belohnung sind besser als 2 Stunden „nebenbei". Apps, die dabei helfen, stehen in [Kapitel 6](#hilfsmittel).
+- **Handyzeit bewusst einplanen**, statt sie zu verbieten. 30 Minuten Social Media nach dem Lernblock als Belohnung sind besser als 2 Stunden „nebenbei“. Apps, die dabei helfen, stehen in [Kapitel 6](#hilfsmittel).
 
 ::: kurz
 **Benachrichtigungen aus, Handy weg beim Lernen**
@@ -195,9 +195,9 @@ Dazu kommt das, was du ohnehin weißt: Wer beim Lernen „nur kurz" aufs Handy s
 
 ## Multitasking: Warum Hin- und Herspringen Zeit kostet {#zeit-multitasking}
 
-„Ich mach Hausübung und schreib nebenbei mit Freunden" fühlt sich effizient an. Ist es aber nicht.
+„Ich mach Hausübung und schreib nebenbei mit Freunden“ fühlt sich effizient an. Ist es aber nicht.
 
-Die Forschung zum **Aufgabenwechsel** (Task Switching) ist eindeutig. Ein viel zitierter Übersichtsartikel fasst zusammen: Direkt nach einem Wechsel zwischen zwei Aufgaben reagieren Menschen **deutlich langsamer und machen meistens mehr Fehler** [@monsell2003switching]. Diese „Wechselkosten" werden kleiner, wenn man sich auf den Wechsel vorbereiten kann, verschwinden aber **nie ganz**. Das Gehirn muss jedes Mal umschalten: die Regeln der alten Aufgabe loslassen und die der neuen laden.
+Die Forschung zum **Aufgabenwechsel** (Task Switching) ist eindeutig. Ein viel zitierter Übersichtsartikel fasst zusammen: Direkt nach einem Wechsel zwischen zwei Aufgaben reagieren Menschen **deutlich langsamer und machen meistens mehr Fehler** [@monsell2003switching]. Diese „Wechselkosten“ werden kleiner, wenn man sich auf den Wechsel vorbereiten kann, verschwinden aber **nie ganz**. Das Gehirn muss jedes Mal umschalten: die Regeln der alten Aufgabe loslassen und die der neuen laden.
 
 In Laborexperimenten geht es um Millisekunden pro Wechsel. Klingt nach wenig. Aber im echten Leben wechselt man nicht zwischen zwei einfachen Aufgaben, sondern zwischen einer Matheaufgabe und einem Gruppenchat mit 40 neuen Nachrichten. Danach weißt du oft nicht mehr, wo du im Rechenweg warst, und fängst die Aufgabe von vorne an.
 
@@ -205,7 +205,7 @@ In Laborexperimenten geht es um Millisekunden pro Wechsel. Klingt nach wenig. Ab
 
 - **Ein Block, ein Fach, eine Aufgabe.** In einem 45-Minuten-Block nur Mathe. Das nächste Fach im nächsten Block.
 - **Ähnliches bündeln:** Alle Nachrichten auf einmal beantworten, statt zehnmal zwischendurch. Alle Erledigungen (Formular, Mail an Lehrer, Bücher zurückgeben) in einen Block.
-- **Notizzettel für Gedanken:** Wenn dir mitten im Lernen etwas einfällt („Muss noch XY schreiben"), schreib es kurz auf einen Zettel neben dir und mach weiter. Später erledigen.
+- **Notizzettel für Gedanken:** Wenn dir mitten im Lernen etwas einfällt („Muss noch XY schreiben“), schreib es kurz auf einen Zettel neben dir und mach weiter. Später erledigen.
 
 Nur zur Klarheit: Das ist etwas anderes als *Interleaving*, also das absichtliche Mischen von Aufgabentypen *innerhalb* eines Fachs beim Üben. Das ist nützlich und steht in [Kapitel 2](#lernmethoden). Schädlich ist das Springen zwischen Lernen und Dingen, die nichts damit zu tun haben.
 
@@ -221,14 +221,14 @@ Nur zur Klarheit: Das ist etwas anderes als *Interleaving*, also das absichtlich
 
 Alle Methoden in diesem Buch funktionieren nur, wenn du sie lange genug durchziehst. Deshalb die Frage: Wie lange dauert es, bis etwas zur Gewohnheit wird, bis du also nicht mehr jedes Mal darüber nachdenken musst?
 
-Oft hört man „21 Tage". Diese Zahl geht vermutlich auf ein Buch eines Schönheitschirurgen aus dem Jahr 1960 zurück. Er schrieb, dass sich seine Patienten nach etwa 21 Tagen an ihr neues Gesicht gewöhnen. Mit Gewohnheiten hatte das nichts zu tun [@gardner2012myth].
+Oft hört man „21 Tage“. Diese Zahl geht vermutlich auf ein Buch eines Schönheitschirurgen aus dem Jahr 1960 zurück. Er schrieb, dass sich seine Patienten nach etwa 21 Tagen an ihr neues Gesicht gewöhnen. Mit Gewohnheiten hatte das nichts zu tun [@gardner2012myth].
 
 Die bekannteste echte Studie dazu kommt vom University College London.
 
 ::: studie
 **Wie lange dauert eine Gewohnheit?** [@lally2010habits]
 
-- **Wer:** 96 Personen wählten selbst ein neues, gesundes Verhalten, zum Beispiel ein Glas Wasser trinken oder 15 Minuten laufen, das sie einmal täglich nach einem festen Auslöser ausführten (etwa „nach dem Frühstück").
+- **Wer:** 96 Personen wählten selbst ein neues, gesundes Verhalten, zum Beispiel ein Glas Wasser trinken oder 15 Minuten laufen, das sie einmal täglich nach einem festen Auslöser ausführten (etwa „nach dem Frühstück“).
 - **Wie lange:** 84 Tage lang gaben sie jeden Tag an, wie automatisch sich das Verhalten anfühlte.
 - **Ergebnis:** Die Automatisierung stieg am Anfang schnell, dann immer langsamer, bis sie ein Plateau erreichte. Bis dahin vergingen im Durchschnitt **66 Tage**. Die Spanne war riesig: von **18 Tagen** bis zu hochgerechnet **254 Tagen**.
 - **Ein verpasster Tag:** Einmal auszulassen hat den Aufbau der Gewohnheit nicht ernsthaft gestört.
@@ -240,9 +240,9 @@ Die bekannteste echte Studie dazu kommt vom University College London.
 Was ich daraus mitnehme:
 
 - **Rechne mit 2 bis 3 Monaten**, nicht mit 3 Wochen. Wenn sich eine neue Lernroutine nach 3 Wochen noch anstrengend anfühlt, ist das normal, kein Versagen.
-- **Ein fester Auslöser ist der Schlüssel.** Alle Teilnehmenden hatten einen täglichen Auslöser. Das ist genau die Wenn-dann-Struktur von oben: „Wenn ich aus dem Bus steige, dann ...".
+- **Ein fester Auslöser ist der Schlüssel.** Alle Teilnehmenden hatten einen täglichen Auslöser. Das ist genau die Wenn-dann-Struktur von oben: „Wenn ich aus dem Bus steige, dann ...“.
 - **Ein verpasster Tag ist egal.** Zwei, drei, vier hintereinander nicht. Die Regel, die ich mir gemacht habe: *Nie zweimal hintereinander auslassen.*
-- **Klein anfangen.** Ein kleines Verhalten hältst du leichter jeden Tag durch, und tägliche Wiederholung ist das, was die Gewohnheit aufbaut. Lieber jeden Tag 10 Minuten Karteikarten als „jeden Tag 2 Stunden lernen".
+- **Klein anfangen.** Ein kleines Verhalten hältst du leichter jeden Tag durch, und tägliche Wiederholung ist das, was die Gewohnheit aufbaut. Lieber jeden Tag 10 Minuten Karteikarten als „jeden Tag 2 Stunden lernen“.
 
 ::: kurz
 **Gewohnheit mit festem Auslöser**
@@ -260,7 +260,7 @@ Die Weltgesundheitsorganisation empfiehlt Kindern und Jugendlichen **im Durchsch
 
 Und das Lernen? Eine Meta-Analyse hat untersucht, ob eine einzelne Sporteinheit die Denkleistung direkt verbessert [@chang2012exercise]. Ergebnis: ja, aber **nur ein kleiner Effekt** (g ≈ 0,10), egal ob während, direkt nach oder einige Zeit nach dem Sport gemessen wurde. Sport ist also kein Geheimtrick, der dich vor der Schularbeit schlauer macht. Er ist wichtig für deine Gesundheit, deine Laune und, wie in [Kapitel 3](#schlaf) beschrieben, auch für deinen Schlaf. Das sind gute Gründe, ihn nicht zu streichen.
 
-Gute Nachricht für knappe Tage: Bewegung muss nicht „Training" heißen. Mit dem Rad zur Bushaltestelle fahren, eine Station früher aussteigen und gehen, mit Freunden Basketball spielen: Das zählt alles. Und es ist gleichzeitig Freizeit.
+Gute Nachricht für knappe Tage: Bewegung muss nicht „Training“ heißen. Mit dem Rad zur Bushaltestelle fahren, eine Station früher aussteigen und gehen, mit Freunden Basketball spielen: Das zählt alles. Und es ist gleichzeitig Freizeit.
 
 ::: kurz
 **Bewegung einplanen**
@@ -274,14 +274,14 @@ Gute Nachricht für knappe Tage: Bewegung muss nicht „Training" heißen. Mit d
 
 Ich habe oben geschrieben: Freizeit zuerst in den Wochenplan. Hier ist der Grund und gleichzeitig eine Warnung.
 
-Der Grund: Was im Plan steht, passiert eher. Was nicht drinsteht, wird von Hausübungen und Lernen aufgefressen. Wenn „Samstag Freunde treffen" nicht im Plan steht, ist es am Samstag plötzlich „eigentlich sollte ich noch ...".
+Der Grund: Was im Plan steht, passiert eher. Was nicht drinsteht, wird von Hausübungen und Lernen aufgefressen. Wenn „Samstag Freunde treffen“ nicht im Plan steht, ist es am Samstag plötzlich „eigentlich sollte ich noch ...“.
 
-Die Warnung kommt aus einer Reihe von 13 Studien [@tonietto2016calendar]: Wer Freizeit **auf die Minute genau** plant („Kino von 14:00 bis 16:00"), freut sich weniger darauf und genießt sie weniger. Geplante Freizeit fühlt sich plötzlich wie ein Termin an, wie Arbeit. Gleichzeitig zeigten die Forscher: Wer Freizeit plant, macht sie eher tatsächlich. Die Lösung, die sie vorschlagen: **grob planen**. Also einen Tag oder einen Nachmittag festlegen, aber keine genaue Uhrzeit.
+Die Warnung kommt aus einer Reihe von 13 Studien [@tonietto2016calendar]: Wer Freizeit **auf die Minute genau** plant („Kino von 14:00 bis 16:00“), freut sich weniger darauf und genießt sie weniger. Geplante Freizeit fühlt sich plötzlich wie ein Termin an, wie Arbeit. Gleichzeitig zeigten die Forscher: Wer Freizeit plant, macht sie eher tatsächlich. Die Lösung, die sie vorschlagen: **grob planen**. Also einen Tag oder einen Nachmittag festlegen, aber keine genaue Uhrzeit.
 
 Für deinen Wochenplan heißt das:
 
 - **Lernblöcke:** genaue Uhrzeit (16:45 bis 17:30, Mathe Übungsblatt 3).
-- **Freizeit:** grober Rahmen („Samstagnachmittag: frei, Freunde", „Mittwochabend: Projekt").
+- **Freizeit:** grober Rahmen („Samstagnachmittag: frei, Freunde“, „Mittwochabend: Projekt“).
 - **Freizeit ist geschützt.** Sie wird nicht für Lernen geopfert, wenn du die Lernblöcke gemacht hast. Wenn du sie nicht gemacht hast, ist das ein Zeichen, dass der Plan zu voll war, und kein Grund, die Freizeit zu streichen. Passe den nächsten Plan an.
 
 ::: kurz
@@ -289,7 +289,7 @@ Für deinen Wochenplan heißt das:
 
 - Freizeit zuerst eintragen, aber nur grob (Tag/Nachmittag), nicht auf die Minute.
 - **Evidenz:** mittel (13 Studien, vor allem mit Erwachsenen und Studierenden).
-- **Aufwand:** niedrig. **Ideal für:** alle, deren Freizeit immer „irgendwann später" stattfindet.
+- **Aufwand:** niedrig. **Ideal für:** alle, deren Freizeit immer „irgendwann später“ stattfindet.
 :::
 
 ## Ein Beispiel-Schultag {#zeit-beispieltag}
