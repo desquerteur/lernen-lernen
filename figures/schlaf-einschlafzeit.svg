@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="478.88875pt" height="226.224859pt" viewBox="0 0 478.88875 226.224859" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T17:36:33.547323</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 226.224859 
+L 478.88875 226.224859 
+L 478.88875 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 142.06 170.952859 
+L 424.62 170.952859 
+L 424.62 33.558281 
+L 142.06 33.558281 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 142.06 170.952859 
+L 142.06 33.558281 
+" clip-path="url(#p7b5a1f3705)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m5e404c8182" d="M 0 0 
+L 0 3.5 
+" style="stroke: #6b7280; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5e404c8182" x="142.06" y="170.952859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="142.06" y="185.170633" transform="rotate(-0 142.06 185.170633)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 186.21 170.952859 
+L 186.21 33.558281 
+" clip-path="url(#p7b5a1f3705)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m5e404c8182" x="186.21" y="170.952859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="186.21" y="185.170633" transform="rotate(-0 186.21 185.170633)">5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 230.36 170.952859 
+L 230.36 33.558281 
+" clip-path="url(#p7b5a1f3705)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m5e404c8182" x="230.36" y="170.952859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="230.36" y="185.170633" transform="rotate(-0 230.36 185.170633)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 274.51 170.952859 
+L 274.51 33.558281 
+" clip-path="url(#p7b5a1f3705)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m5e404c8182" x="274.51" y="170.952859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="274.51" y="185.170633" transform="rotate(-0 274.51 185.170633)">15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 318.66 170.952859 
+L 318.66 33.558281 
+" clip-path="url(#p7b5a1f3705)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m5e404c8182" x="318.66" y="170.952859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="318.66" y="185.170633" transform="rotate(-0 318.66 185.170633)">20</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 362.81 170.952859 
+L 362.81 33.558281 
+" clip-path="url(#p7b5a1f3705)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m5e404c8182" x="362.81" y="170.952859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="362.81" y="185.170633" transform="rotate(-0 362.81 185.170633)">25</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 406.96 170.952859 
+L 406.96 33.558281 
+" clip-path="url(#p7b5a1f3705)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m5e404c8182" x="406.96" y="170.952859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="406.96" y="185.170633" transform="rotate(-0 406.96 185.170633)">30</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1d2330" x="283.34" y="198.671375" transform="rotate(-0 283.34 198.671375)">Durchschnittliche Einschlafzeit im Schlaflabor (Minuten)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <defs>
+       <path id="m7bf3260ea7" d="M 0 0 
+L -3.5 0 
+" style="stroke: #6b7280; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m7bf3260ea7" x="142.06" y="49.970107" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #6b7280" x="135.06" y="53.579365" transform="rotate(-0 135.06 53.579365)">Liste erledigter Aufgaben</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m7bf3260ea7" x="142.06" y="79.017587" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #6b7280" x="135.06" y="82.626845" transform="rotate(-0 135.06 82.626845)">To-do-Liste (5 min)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m7bf3260ea7" x="142.06" y="125.493554" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #6b7280" x="135.06" y="129.102812" transform="rotate(-0 135.06 129.102812)">Leuchtender E-Reader</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m7bf3260ea7" x="142.06" y="154.541033" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #6b7280" x="135.06" y="158.150291" transform="rotate(-0 135.06 158.150291)">Gedrucktes Buch</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 142.06 39.803489 
+L 363.6047 39.803489 
+L 363.6047 60.136725 
+L 142.06 60.136725 
+z
+" clip-path="url(#p7b5a1f3705)" style="fill: #6b7280"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 142.06 68.850969 
+L 281.7506 68.850969 
+L 281.7506 89.184205 
+L 142.06 89.184205 
+z
+" clip-path="url(#p7b5a1f3705)" style="fill: #2f9e6b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 142.06 115.326936 
+L 368.5495 115.326936 
+L 368.5495 135.660172 
+L 142.06 135.660172 
+z
+" clip-path="url(#p7b5a1f3705)" style="fill: #e8833a"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 142.06 144.374416 
+L 281.1325 144.374416 
+L 281.1325 164.707651 
+L 142.06 164.707651 
+z
+" clip-path="url(#p7b5a1f3705)" style="fill: #2f9e6b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 142.06 170.952859 
+L 142.06 33.558281 
+" style="fill: none; stroke: #6b7280; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 142.06 170.952859 
+L 424.62 170.952859 
+" style="fill: none; stroke: #6b7280; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d2330" x="368.0197" y="52.308349" transform="rotate(-0 368.0197 52.308349)">25,1 min</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d2330" x="286.1656" y="81.355829" transform="rotate(-0 286.1656 81.355829)">15,8 min</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d2330" x="372.9645" y="127.831796" transform="rotate(-0 372.9645 127.831796)">25,6 min</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d2330" x="285.5475" y="156.879276" transform="rotate(-0 285.5475 156.879276)">15,8 min</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="142.06" y="28.184498" transform="rotate(-0 142.06 28.184498)">Schreiben vor dem Schlafen (Scullin et al., 2018; n = 57)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="142.06" y="103.707944" transform="rotate(-0 142.06 103.707944)">Lesen vor dem Schlafen (Chang et al., 2015; n = 12)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="142.06" y="15.558281" transform="rotate(-0 142.06 15.558281)">Zwei Experimente, je rund 9–10 Minuten Unterschied</text>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="7.2" y="217.223102" transform="rotate(-0 7.2 217.223102)">Mittelwerte, gemessen mit Polysomnographie. Kleine Stichproben, junge Erwachsene – Richtwerte, keine Garantie.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7b5a1f3705">
+   <rect x="142.06" y="33.558281" width="282.56" height="137.394578"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,19 @@
+id,name,kapitel,evidenz,aufwand,wofuer,quelle
+genug-schlaf,8–10 Stunden Schlaf als Teenager,3,3,mittel,Konzentration und Gedächtnis jeden Tag,paruthi2016recommended;lo2016needforsleep
+fixe-schlafzeiten,Feste Schlaf- und Aufstehzeiten (auch am Wochenende),3,2,mittel,"Leichter einschlafen, wacher am Morgen",phillips2017irregular;okano2019sleep
+licht-abends,Abends gedimmtes Licht und weniger Bildschirm,3,2,mittel,Schneller einschlafen,gooley2011exposure;chang2015evening;hale2015screen
+licht-morgens,Morgens raus ins Tageslicht,3,2,niedrig,Innere Uhr nach vorne schieben,phillips2017irregular;crowley2007sleep
+kuehles-zimmer,"Kühles, dunkles, ruhiges Schlafzimmer",3,2,niedrig,Durchschlafen,okamotomizuno2012thermal;who2009night
+warme-dusche,Warme Dusche/Bad 1–2 h vor dem Schlafen,3,2,niedrig,Schneller einschlafen,haghayegh2019before
+koffein-stopp,Kein Koffein in den 6 h vor dem Schlafen,3,2,niedrig,Mehr und tieferer Schlaf,drake2013caffeine
+todo-liste,5-Minuten-To-do-Liste vor dem Schlafen,3,2,niedrig,Gedankenkreisen stoppen,scullin2018effects
+pmr,Progressive Muskelentspannung (PMR),3,3,mittel,Schlafqualität und Anspannung,donato2026progressive
+langsam-atmen,Langsames Atmen (≤ 10 Atemzüge/min),3,1,niedrig,Runterkommen vor dem Einschlafen,eide2026slow
+bilder-ablenkung,Bilder-Ablenkung (Fantasieszene ausmalen),3,1,niedrig,Gedankenkreisen beim Einschlafen,harvey2002management
+kognitives-mischen,Kognitives Mischen (zufällige Wörter vorstellen),3,1,niedrig,Gedankenkreisen beim Einschlafen,beaudoin2016serial
+militaer-methode,Militär-Methode (Entspannen + Atmen + Bild),3,1,niedrig,Einschlafen – Bausteine belegt,clevelandclinic2024military;donato2026progressive
+paradoxe-intention,"Paradoxe Intention (""wach bleiben wollen"")",3,1,niedrig,Einschlafdruck rausnehmen,broomfield2003paradoxical
+power-nap,Power-Nap 10–20 Minuten,3,2,niedrig,Nachmittagstief überbrücken,brooks2006brief
+split-schlaf,Geteilter Schlaf (Nacht + 90-min-Nap),3,2,hoch,"Notlösung, wenn die Nacht zu kurz ist",lo2019split;lo2020split
+schlaftagebuch,Schlaftagebuch (2 Wochen),3,2,niedrig,Eigene Muster erkennen,carney2012consensus
+luzides-traeumen,Luzides Träumen (MILD/SSILD),3,1,hoch,"Neugier, Traumerinnerung – kein Lern-Booster",stumbrys2012induction;aspy2020findings

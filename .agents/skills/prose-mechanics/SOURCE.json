@@ -1,0 +1,15 @@
+{
+  "repository": "rhavekost/author-toolkit",
+  "commit": "b5e15efacf7b380ff5785ded4eca6f0006fdb383",
+  "path": "skills/prose-mechanics/SKILL.md",
+  "url": "https://github.com/rhavekost/author-toolkit/tree/b5e15efacf7b380ff5785ded4eca6f0006fdb383/skills/prose-mechanics",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "fc327237f1b07b1c280092fc2f71a0a41da2734209c44e05d059fedd8cab53dc",
+  "imported": "2026-12-04",
+  "changes": [
+    "Copied the repository-level references/finding-schema.json into the skill and changed its path from ../../references/ to references/"
+  ]
+}

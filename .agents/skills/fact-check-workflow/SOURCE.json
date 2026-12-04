@@ -1,0 +1,19 @@
+{
+  "repository": "jamditis/claude-skills-journalism",
+  "commit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+  "path": "journalism-core/skills/fact-check-workflow/SKILL.md",
+  "url": "https://github.com/jamditis/claude-skills-journalism/tree/dc20f2fcce314195ff3bf6b5057f36153df293eb/journalism-core/skills/fact-check-workflow",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "2b97387f8ca1b65f167938ed7588c41ce8a6722304364222f8cd55ad4dddf585",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import",
+    "Omitted agents/openai.yaml (Codex UI metadata)"
+  ],
+  "omitted_files": [
+    "agents/openai.yaml"
+  ]
+}

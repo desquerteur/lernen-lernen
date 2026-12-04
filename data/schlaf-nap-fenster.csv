@@ -1,0 +1,6 @@
+# source: brooks2006brief (abstract). Benefit windows in minutes after waking from the nap. n=24 young adults, night sleep restricted to ~5 h, nap at 15:00, 3 h of testing. "|" = line break in the chart label.
+nap_min,nutzen_start,nutzen_ende,traegheit,beschreibung
+5,,,0,kaum Vorteile gegenüber keinem Nap
+10,0,155,0,sofort besser – einige Effekte bis 155 min
+20,35,125,0,besser ab 35 min – bis 125 min
+30,,155,1,erst Schlafträgheit – dann besser bis 155 min|(Beginn im Abstract nicht beziffert)

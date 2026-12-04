@@ -1,0 +1,20 @@
+id,name,kapitel,evidenz,aufwand,wofuer,quelle
+active-recall,Active Recall (sich selbst abfragen),2,3,mittel,"Fakten, Begriffe und Rechenwege langfristig behalten",roediger2006testenhanced;adesope2017rethinking;dunlosky2013improving
+spaced-repetition,Spaced Repetition (verteilt wiederholen),2,3,niedrig,Stoff über Wochen und Monate behalten,cepeda2006distributed;cepeda2008spacing;dunlosky2013improving
+blatt-methode,Blatt-Methode (alles Gewusste aufschreiben),2,3,niedrig,Nach der Stunde oder dem Kapitel Lücken finden,roediger2006testenhanced;adesope2017rethinking
+karteikarten,Karteikarten / Leitner-Kasten,2,3,mittel,"Vokabeln, Definitionen, Formeln",adesope2017rethinking;cepeda2006distributed
+interleaving,Interleaving (Aufgabentypen mischen),2,2,niedrig,"Rechenfächer, Aufgabentypen erkennen",brunmair2019similarity;rohrer2015interleaved;rohrer2020randomized
+selbsterklaeren,Selbsterklären und Warum-Fragen,2,2,mittel,Zusammenhänge verstehen statt nur merken,bisra2018inducing;dunlosky2013improving
+feynman,Feynman-Methode (einfach erklären),2,2,mittel,Verständnis vor der Prüfung prüfen,kobayashi2019teaching;bisra2018inducing
+lernen-durch-lehren,Lernen durch Lehren (anderen erklären),2,2,mittel,Lerngruppen und tiefes Verständnis,kobayashi2019teaching
+loesungsbeispiele,Lösungsbeispiele zuerst (Mathe/Physik),2,3,niedrig,Einstieg in neue Rechenthemen,sweller1985worked;barbieri2023worked;kalyuga2003expertise
+fehlerliste,Fehlerliste für Rechenfächer,2,1,niedrig,Typische eigene Fehler vor der Prüfung wiederholen,
+dual-coding,Dual Coding (Wort + Skizze),2,2,mittel,"Abläufe, Technik, Naturwissenschaften",clark1991dual;noetel2022multimedia
+zeichnen,Begriffe skizzieren statt abschreiben,2,2,niedrig,Begriffe und Bilder merken,wammes2016drawing
+loci,Gedächtnispalast (Loci-Methode),2,2,hoch,Listen und Reihenfolgen,twomey2021loci
+pomodoro,Pomodoro (25 min Arbeit / 5 min Pause),2,1,niedrig,Anfangen trotz Unlust und Pausen strukturieren,cirillo2018pomodoro;biwer2023effort;albulescu2022break
+wiederlesen,Nochmal durchlesen,2,1,niedrig,Nur für den ersten Durchgang durch neuen Stoff,dunlosky2013improving;roediger2006testenhanced;karpicke2009metacognitive
+markieren,Markieren und Unterstreichen,2,1,niedrig,Höchstens wenig und erst nach dem Lesen,dunlosky2013improving
+zusammenfassen,Zusammenfassen in eigenen Worten,2,1,mittel,Nur hilfreich wenn wirklich in eigenen Worten,dunlosky2013improving
+stille-lernen,Stille oder Instrumentalmusik beim Lernen,2,2,niedrig,Lesen und Auswendiglernen,kaempfe2011background;perham2014music
+benachrichtigungen-aus,Benachrichtigungen aus beim Lernen,2,2,niedrig,Konzentration halten,stothart2015notification

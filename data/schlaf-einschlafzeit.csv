@@ -1,0 +1,6 @@
+# sources: scullin2018effects (Table 1, PSG sleep onset latency, n=57); chang2015evening (n=12, ~4 h reading before bed, 5 evenings each)
+studie,bedingung,minuten,sd,n
+Scullin et al. 2018,Liste erledigter Aufgaben,25.09,15.94,29
+Scullin et al. 2018,To-do-Liste (5 min),15.82,14.07,28
+Chang et al. 2015,Leuchtender E-Reader,25.65,18.78,12
+Chang et al. 2015,Gedrucktes Buch,15.75,13.09,12

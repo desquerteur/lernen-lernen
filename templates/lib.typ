@@ -238,7 +238,7 @@
   page(margin: (x: 20mm, top: 30mm, bottom: 22mm), header: none, footer: none, numbering: none)[
     #block(width: 100%, line(length: 100%, stroke: 0.6pt + rule-dark))
     #v(1fr)
-    #text(font: sans, size: 10pt, weight: "semibold", fill: accent, tracking: 0.2em, upper("Nachschlagewerk"))
+    #text(font: sans, size: 10pt, weight: "semibold", fill: accent, tracking: 0.2em, upper("Lernen · Schlaf · Zeit"))
     #v(4mm)
     #block(text(font: sans, size: 46pt, weight: "bold", fill: ink, hyphenate: false, tracking: -0.01em)[#title])
     #v(1mm)

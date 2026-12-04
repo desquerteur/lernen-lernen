@@ -1,0 +1,11 @@
+id,name,kapitel,evidenz,aufwand,wofuer,quelle
+hm-anki,Lernkarten-App mit Wiederholplan (Anki/FSRS),6,3,mittel,Fakten langfristig behalten,dunlosky2013improving;cepeda2006distributed;ye2022stochastic
+hm-blocker,App-Blocker mit Verzögerung (z. B. Warden+),6,2,niedrig,Handy-Ablenkung beim Lernen verhindern,allcott2022digital;desquerteur2026wardenplus
+hm-buendeln,Benachrichtigungen bündeln (3× am Tag),6,2,niedrig,Weniger Unterbrechungen und Stress,fitz2019batching;stothart2015notification
+hm-pc-blocker,Website-Sperre am PC (z. B. Cold Turkey),6,2,niedrig,Ablenkung am Computer verhindern,allcott2022digital
+hm-forest,Fokuszeit als Spiel (Forest),6,1,niedrig,Motivation für Handy-freie Blöcke,forest2026app
+hm-kuechenwecker,Küchenwecker statt Handy-Timer,6,2,niedrig,Feste Lernblöcke ohne Handy in der Hand,biwer2023effort
+hm-notizen-fragen,Notizen als Fragen schreiben,6,2,niedrig,Mit eigenen Notizen abfragen,roediger2006testenhanced
+hm-ki-tutor,KI als Tutor (Hinweise + Abfragen statt Lösungen),6,2,niedrig,Erklären lassen und sich abfragen,kestin2025tutoring;bastani2025generative
+hm-tracker,Schlaf-Tracker nur für Dauer und Regelmäßigkeit,6,1,mittel,Schlafmuster grob sehen,chinoy2021performance;baron2017orthosomnia
+hm-rauschen,Leises Rauschen mit Abschalt-Timer,6,1,niedrig,Lärm beim Einschlafen überdecken,riedy2021noise

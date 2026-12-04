@@ -1,0 +1,6 @@
+# source: bka2026schulwochen (38 billable school weeks 2026/27); own calculation, 5 rides per week (morning ride only)
+minuten_pro_fahrt,stunden_pro_woche,stunden_pro_schuljahr
+10,0.83,31.7
+15,1.25,47.5
+20,1.67,63.3
+25,2.08,79.2

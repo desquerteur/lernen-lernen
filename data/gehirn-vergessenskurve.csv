@@ -1,0 +1,9 @@
+# source: @murre2015replication Table 3 (savings, method of savings; Ebbinghaus 1885 p. 56 and the replication by J. Dros)
+intervall,stunden,ebbinghaus,dros
+20 min,0.333,0.582,0.472
+1 h,1,0.442,0.373
+9 h,9,0.358,0.276
+1 Tag,24,0.337,0.317
+2 Tage,48,0.278,0.230
+6 Tage,144,0.254,0.168
+31 Tage,744,0.211,0.041

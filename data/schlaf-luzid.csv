@@ -1,0 +1,8 @@
+# sources: aspy2017reality via aspy2020findings (NALDIS group RT+WBTB+MILD, % of nights with lucid dream); aspy2020findings (ILDIS, n=355, week 2)
+gruppe,prozent_naechte,quelle
+NALDIS Woche 1 (ohne Technik),9.4,aspy2017reality
+NALDIS Woche 2 (RT + WBTB + MILD),17.4,aspy2017reality
+ILDIS Woche 2: MILD-Gruppen (gewichtet),16.5,aspy2020findings
+ILDIS Woche 2: SSILD,16.9,aspy2020findings
+ILDIS: in ≤ 10 min wieder eingeschlafen,18.3,aspy2020findings
+ILDIS: länger als 10 min wach,11.1,aspy2020findings

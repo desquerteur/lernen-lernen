@@ -1,0 +1,45 @@
+{
+  "repository": "buyoung/skills",
+  "commit": "ac480955466b08b0531ca44429041d6662041b25",
+  "path": "skills/typst-creator/SKILL.md",
+  "url": "https://github.com/buyoung/skills/tree/ac480955466b08b0531ca44429041d6662041b25/skills/typst-creator",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "cfa17250017743d395a5d2e980f348e65324aae1c3ab0ddee50556a234df6f63",
+  "imported": "2026-12-04",
+  "changes": [
+    "Markdown-only import",
+    "Omitted evals/ (fixtures, eval prompts, validators) and scripts/ (version-support validator and its test); SKILL.md still names them as optional upstream tooling"
+  ],
+  "omitted_files": [
+    "evals/evals.json",
+    "evals/fixtures/api-regressions.typ",
+    "evals/fixtures/assets/data.json",
+    "evals/fixtures/assets/diagram.svg",
+    "evals/fixtures/assets/helpers/load.typ",
+    "evals/fixtures/assets/imports/math.typ",
+    "evals/fixtures/assets/imports/template.typ",
+    "evals/fixtures/assets/imports/utils.typ",
+    "evals/fixtures/assets/references.bib",
+    "evals/fixtures/bundle.typ",
+    "evals/fixtures/common.typ",
+    "evals/fixtures/context.typ",
+    "evals/fixtures/html.typ",
+    "evals/fixtures/long-document.typ",
+    "evals/fixtures/presentation.typ",
+    "evals/fixtures/README.md",
+    "evals/fixtures/resources.typ",
+    "evals/fixtures/typst-0.13.typ",
+    "evals/fixtures/typst-0.14.typ",
+    "evals/fixtures/typst-0.15-path.typ",
+    "evals/fixtures/typst-0.15.typ",
+    "evals/inputs/assets/diagram.svg",
+    "evals/inputs/existing.typ",
+    "evals/inputs/migration.typ",
+    "evals/inputs/references.bib",
+    "scripts/test_validate_version_support.py",
+    "scripts/validate_version_support.py"
+  ]
+}

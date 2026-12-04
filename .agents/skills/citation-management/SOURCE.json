@@ -1,0 +1,19 @@
+{
+  "repository": "K-Dense-AI/claude-scientific-skills",
+  "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
+  "path": "skills/citation-management/SKILL.md",
+  "url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3/skills/citation-management",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "ca1b473108c4b49843538f49ea1219668472a9ddec9624d1da41383a8aab2a05",
+  "imported": "2026-12-04",
+  "changes": [
+    "Omitted scripts/search_google_scholar.py (offers routing traffic through random free proxies via scholarly.ProxyGenerator)",
+    "Removed the 'Citing Scientific Agent Skills' section, which told the agent to add the vendor's paper to the user's references"
+  ],
+  "omitted_files": [
+    "scripts/search_google_scholar.py"
+  ]
+}

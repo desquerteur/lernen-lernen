@@ -1,0 +1,15 @@
+{
+  "repository": "ckorhonen/claude-skills",
+  "commit": "68d57b8bad690a5fc26245d7bcd670bc535503be",
+  "path": "skills/practical-typography/SKILL.md",
+  "url": "https://github.com/ckorhonen/claude-skills/tree/68d57b8bad690a5fc26245d7bcd670bc535503be/skills/practical-typography",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "373a415242a572a191bf516a93d95fdb8f0f799e2787525a34eab15a3b6cfc62",
+  "imported": "2026-12-04",
+  "changes": [
+    "Imported unchanged"
+  ]
+}

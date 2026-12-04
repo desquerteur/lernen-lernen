@@ -1,0 +1,6 @@
+# source: @cepeda2008spacing (n = 1354), interpolated optimal gap for recall per test delay (text p. 1099)
+pruefung_in_tagen,optimaler_abstand_tage,anteil_prozent
+7,3,43
+35,8,23
+70,12,17
+350,27,8

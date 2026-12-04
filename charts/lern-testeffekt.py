@@ -1,0 +1,23 @@
+"""Testing effect: Roediger & Karpicke (2006), Experiment 1."""
+import csv
+from style import setup, save, note, C, DATA
+
+rows = [r for r in csv.DictReader(l for l in open(DATA / "lern-testeffekt.csv", encoding="utf-8") if not l.startswith("#"))]
+fig, ax = setup()
+idx = range(len(rows))
+w = 0.38
+b1 = ax.bar([i - w / 2 for i in idx], [int(r["nochmal_lesen"]) for r in rows], w, color=C["accent2"], label="Text nochmal gelesen")
+b2 = ax.bar([i + w / 2 for i in idx], [int(r["abfragen"]) for r in rows], w, color=C["accent"], label="Sich selbst abgefragt")
+for bars in (b1, b2):
+    for b in bars:
+        ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 1.5, f"{b.get_height():.0f} %", ha="center", fontsize=8.5, color=C["ink"])
+ax.set_xticks(list(idx))
+ax.set_xticklabels([f"Test nach\n{r['abstand']}" for r in rows])
+ax.set_ylim(0, 118)
+ax.set_yticks(range(0, 101, 20))
+ax.set_ylabel("Erinnerter Inhalt (%)")
+ax.set_title("Abfragen schlägt Nochmal-Lesen – auf längere Sicht")
+ax.legend(loc="upper right")
+ax.grid(axis="x", visible=False)
+note(fig, "Quelle: Roediger & Karpicke (2006), Experiment 1, n = 120 Studierende, Sachtexte.")
+save(fig, "lern-testeffekt")

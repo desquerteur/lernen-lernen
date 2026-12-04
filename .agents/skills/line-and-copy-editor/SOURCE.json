@@ -1,0 +1,15 @@
+{
+  "repository": "ghanemzadeh/claude-skills",
+  "commit": "fae66819c8029cef9493e759519508ef3edfe8a1",
+  "path": "line-and-copy-editor/SKILL.md",
+  "url": "https://github.com/ghanemzadeh/claude-skills/tree/fae66819c8029cef9493e759519508ef3edfe8a1/line-and-copy-editor",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "2fafc6444c14d2fd29eced45fdb648e0fb81d0b4a0372fbdddacde41805d76f6",
+  "imported": "2026-12-04",
+  "changes": [
+    "Imported unchanged"
+  ]
+}

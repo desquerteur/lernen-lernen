@@ -1,0 +1,15 @@
+{
+  "repository": "Owl-Listener/designer-skills",
+  "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+  "path": "ui-design/skills/data-visualization/SKILL.md",
+  "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/ui-design/skills/data-visualization",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "f57b42cb3bcd71b1bd8edc22204759037309f50b9da4dfa6d030e8d742dae5d8",
+  "imported": "2026-12-04",
+  "changes": [
+    "Imported unchanged"
+  ]
+}

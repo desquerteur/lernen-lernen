@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="497.296875pt" height="219.060859pt" viewBox="0 0 497.296875 219.060859" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T17:36:38.328399</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 219.060859 
+L 497.296875 219.060859 
+L 497.296875 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 76.636 164.040859 
+L 424.8726 164.040859 
+L 424.8726 21.558281 
+L 76.636 21.558281 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 76.636 164.040859 
+L 76.636 21.558281 
+" clip-path="url(#p204f73ec13)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="mf45a10a32b" d="M 0 0 
+L 0 3.5 
+" style="stroke: #6b7280; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf45a10a32b" x="76.636" y="164.040859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="76.636" y="178.258633" transform="rotate(-0 76.636 178.258633)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 111.45966 164.040859 
+L 111.45966 21.558281 
+" clip-path="url(#p204f73ec13)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mf45a10a32b" x="111.45966" y="164.040859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="111.45966" y="178.258633" transform="rotate(-0 111.45966 178.258633)">30</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 146.28332 164.040859 
+L 146.28332 21.558281 
+" clip-path="url(#p204f73ec13)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mf45a10a32b" x="146.28332" y="164.040859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="146.28332" y="178.258633" transform="rotate(-0 146.28332 178.258633)">60</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 181.10698 164.040859 
+L 181.10698 21.558281 
+" clip-path="url(#p204f73ec13)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mf45a10a32b" x="181.10698" y="164.040859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="181.10698" y="178.258633" transform="rotate(-0 181.10698 178.258633)">90</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 215.93064 164.040859 
+L 215.93064 21.558281 
+" clip-path="url(#p204f73ec13)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mf45a10a32b" x="215.93064" y="164.040859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="215.93064" y="178.258633" transform="rotate(-0 215.93064 178.258633)">120</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 256.558243 164.040859 
+L 256.558243 21.558281 
+" clip-path="url(#p204f73ec13)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mf45a10a32b" x="256.558243" y="164.040859" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b7280" x="256.558243" y="178.258633" transform="rotate(-0 256.558243 178.258633)">155</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d2330" x="76.636" y="191.759375" transform="rotate(-0 76.636 191.759375)">Minuten nach dem Aufwachen (getestet bis ca. 180 min)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="m275ca579f8" d="M 0 0 
+L -3.5 0 
+" style="stroke: #6b7280; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m275ca579f8" x="76.636" y="21.558281" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #6b7280" x="69.636" y="25.167539" transform="rotate(-0 69.636 25.167539)">5-min-Nap</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m275ca579f8" x="76.636" y="63.775341" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #6b7280" x="69.636" y="67.384599" transform="rotate(-0 69.636 67.384599)">10-min-Nap</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m275ca579f8" x="76.636" y="105.992402" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #6b7280" x="69.636" y="109.601659" transform="rotate(-0 69.636 109.601659)">20-min-Nap</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m275ca579f8" x="76.636" y="148.209462" style="fill: #6b7280; stroke: #6b7280; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #6b7280" x="69.636" y="151.81872" transform="rotate(-0 69.636 151.81872)">30-min-Nap</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 76.636 53.221076 
+L 256.558243 53.221076 
+L 256.558243 74.329606 
+L 76.636 74.329606 
+z
+" clip-path="url(#p204f73ec13)" style="fill: #2f9e6b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 117.263603 95.438137 
+L 221.734583 95.438137 
+L 221.734583 116.546667 
+L 117.263603 116.546667 
+z
+" clip-path="url(#p204f73ec13)" style="fill: #1f6feb"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 76.636 137.655197 
+L 256.558243 137.655197 
+L 256.558243 158.763727 
+L 76.636 158.763727 
+z
+" clip-path="url(#p204f73ec13)" style="fill: #1f6feb; opacity: 0.15; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #1f6feb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 76.636 137.655197 
+L 92.887041 137.655197 
+L 92.887041 158.763727 
+L 76.636 158.763727 
+z
+" clip-path="url(#p204f73ec13)" style="fill: url(#hc98284d56c); stroke: #c2410c; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 76.636 164.040859 
+L 76.636 21.558281 
+" style="fill: none; stroke: #6b7280; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 76.636 164.040859 
+L 285.57796 164.040859 
+" style="fill: none; stroke: #6b7280; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d2330" x="264.683764" y="23.584758" transform="rotate(-0 264.683764 23.584758)">kaum Vorteile gegenüber keinem Nap</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d2330" x="264.683764" y="65.801818" transform="rotate(-0 264.683764 65.801818)">sofort besser – einige Effekte bis 155 min</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1d2330" x="264.683764" y="108.018878" transform="rotate(-0 264.683764 108.018878)">besser ab 35 min – bis 125 min</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #1d2330" transform="translate(264.683764 145.554872)">erst Schlafträgheit – dann besser bis 155 min</text>
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #1d2330" transform="translate(264.683764 154.917005)">(Beginn im Abstract nicht beziffert)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="76.636" y="15.558281" transform="rotate(-0 76.636 15.558281)">Wann und wie lange hilft ein kurzer Nap?</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="7.2" y="210.059102" transform="rotate(-0 7.2 210.059102)">Quelle: Brooks &amp; Lack (2006), n = 24 junge Erwachsene nach ~5 h Nachtschlaf. Schraffiert: Schlafträgheit direkt nach dem Nap.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p204f73ec13">
+   <rect x="76.636" y="21.558281" width="348.2366" height="142.482578"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="hc98284d56c" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -33 39 
+L 39 -33 
+M -30 42 
+L 42 -30 
+M -27 45 
+L 45 -27 
+M -24 48 
+L 48 -24 
+M -21 51 
+L 51 -21 
+M -18 54 
+L 54 -18 
+M -15 57 
+L 57 -15 
+M -12 60 
+L 60 -12 
+M -9 63 
+L 63 -9 
+M -6 66 
+L 66 -6 
+M -3 69 
+L 69 -3 
+M 0 72 
+L 72 0 
+M 3 75 
+L 75 3 
+M 6 78 
+L 78 6 
+M 9 81 
+L 81 9 
+M 12 84 
+L 84 12 
+M 15 87 
+L 87 15 
+M 18 90 
+L 90 18 
+M 21 93 
+L 93 21 
+M 24 96 
+L 96 24 
+M 27 99 
+L 99 27 
+M 30 102 
+L 102 30 
+M 33 105 
+L 105 33 
+M 36 108 
+L 108 36 
+" style="fill: #c2410c; stroke: #c2410c; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

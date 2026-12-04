@@ -1,0 +1,12 @@
+id,name,kapitel,evidenz,aufwand,wofuer,quelle
+zeit-inventur,Zeitinventur (eine Woche mitschreiben),5,1,mittel,Sehen wo die Zeit hingeht,
+zeit-wenn-dann,Wenn-dann-Pläne,5,3,niedrig,Vorhaben wirklich umsetzen,gollwitzer2006implementation
+zeit-wochenplan,Wochenplan mit Zeitblöcken,5,2,mittel,Woche planen statt reagieren,aeon2021time;gollwitzer2006implementation
+zeit-eisenhower,Wichtig vor dringend (Eisenhower-Matrix),5,1,niedrig,Prioritäten richtig setzen,zhu2018urgency
+zeit-klein-schneiden,Aufgaben klein schneiden,5,2,niedrig,Aufschieben überwinden,steel2007procrastination
+zeit-handy-weg,Benachrichtigungen aus / Handy weg,5,2,niedrig,Konzentriert lernen,stothart2015notification;bottger2023braindrain;hartanto2024mere
+zeit-monotasking,Monotasking: ein Block ein Fach,5,2,niedrig,Wechselkosten vermeiden,monsell2003switching
+zeit-gewohnheit,Gewohnheit mit festem Auslöser,5,2,niedrig,Methoden dauerhaft beibehalten,lally2010habits
+zeit-bewegung,60 Minuten Bewegung pro Tag,5,2,mittel,Gesundheit Laune und Schlaf,bull2020who;chang2012exercise
+zeit-freizeit-grob,Freizeit grob einplanen und schützen,5,2,niedrig,Echte Freizeit ohne schlechtes Gewissen,tonietto2016calendar
+zeit-rueckblick,Wochenrückblick,5,1,niedrig,Aus jeder Woche lernen,

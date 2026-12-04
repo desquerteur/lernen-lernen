@@ -1,0 +1,15 @@
+{
+  "repository": "rhavekost/author-toolkit",
+  "commit": "b5e15efacf7b380ff5785ded4eca6f0006fdb383",
+  "path": "skills/narrative-nonfiction/SKILL.md",
+  "url": "https://github.com/rhavekost/author-toolkit/tree/b5e15efacf7b380ff5785ded4eca6f0006fdb383/skills/narrative-nonfiction",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "7e34b20de8a7205b2004ccee446cb22f69896bb616754d1971c00de217614af7",
+  "imported": "2026-12-04",
+  "changes": [
+    "Copied the repository-level references/finding-schema.json into the skill and changed its path from ../../references/ to references/"
+  ]
+}

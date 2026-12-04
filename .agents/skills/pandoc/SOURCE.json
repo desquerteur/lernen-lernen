@@ -1,0 +1,20 @@
+{
+  "repository": "eins78/agent-skills",
+  "commit": "ebb22c4ce1863fc6a893760cd0d09414a4a58a89",
+  "path": "skills/pandoc/SKILL.md",
+  "url": "https://github.com/eins78/agent-skills/tree/ebb22c4ce1863fc6a893760cd0d09414a4a58a89/skills/pandoc",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "3e5a6adfa2e6711df54cc184f209ad25153c5569b8b1d1f2824ba345128ec46d",
+  "imported": "2026-12-04",
+  "changes": [
+    "Omitted tests/ (test-md2pdf-print.sh and its fixture)",
+    "Kept scripts/md2pdf-print.sh, scripts/md2kindle-epub.sh and themes/marked-print.css after a full read (local pandoc/Chrome calls only, no network)"
+  ],
+  "omitted_files": [
+    "tests/fixtures/print-test.md",
+    "tests/test-md2pdf-print.sh"
+  ]
+}

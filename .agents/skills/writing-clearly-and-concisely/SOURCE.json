@@ -1,0 +1,15 @@
+{
+  "repository": "softaworks/agent-toolkit",
+  "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+  "path": "skills/writing-clearly-and-concisely/SKILL.md",
+  "url": "https://github.com/softaworks/agent-toolkit/tree/3027f20f3181758385a1bb8c022d4041dfb4de84/skills/writing-clearly-and-concisely",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "d337739105a8a89443f436bc9f6448f960d703cb345a90c978a92bbe62630724",
+  "imported": "2026-12-04",
+  "changes": [
+    "Imported unchanged"
+  ]
+}

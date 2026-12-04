@@ -1,0 +1,15 @@
+{
+  "repository": "buyoung/skills",
+  "commit": "ac480955466b08b0531ca44429041d6662041b25",
+  "path": "skills/clear-writing/SKILL.md",
+  "url": "https://github.com/buyoung/skills/tree/ac480955466b08b0531ca44429041d6662041b25/skills/clear-writing",
+  "license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "source_sha256": "7ab571936d6686cf555dc0eb41ff60609a52b63b80b625c40e9e3960047789a5",
+  "imported": "2026-12-04",
+  "changes": [
+    "Imported unchanged"
+  ]
+}

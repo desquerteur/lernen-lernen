@@ -1,0 +1,7 @@
+id,name,kapitel,evidenz,aufwand,wofuer,quelle
+bus-kurzschlaf,"Kurzschlaf im Bus (10–20 min, Wecker)",4,2,niedrig,Müdigkeit am Vormittag senken,rosekind1994crew;brooks2006brief;ochoa2026army
+bus-aufwachpuffer,Aufwach-Puffer 5–10 min vor dem Aussteigen,4,2,niedrig,Schlaftrunkenheit nach dem Nickerchen abfangen,tassi2000inertia;hilditch2019inertia
+bus-kopfstuetze,Kopf abstützen und zurücklehnen,4,1,niedrig,Im Sitzen besser schlafen,roach2018flat
+bus-ohrstoepsel,Ohrstöpsel und Schlafmaske,4,1,niedrig,Licht und Lärm im Bus ausblenden,hu2015icu
+bus-sicht-vorne,Sicht nach vorne und Handy auf Augenhöhe,4,2,niedrig,Reiseübelkeit beim Lernen vermeiden,turner1999motion;griffin2004visual;kuiper2018looking
+bus-audio,Lernen mit Audio (Hörbuch / eigene Abruffragen),4,2,mittel,Theorie lernen ohne zu lesen,rogowsky2016modality

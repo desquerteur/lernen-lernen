@@ -1,0 +1,9 @@
+# example calculation (assumptions stated in book/05-zeit.md), 168 h per week
+posten,stunden
+Schlaf (9 h × 7),63
+Schule inkl. Pausen (7 h × 5),35
+Schulweg (2 × 40 min × 5),6.7
+Essen & Körperpflege (2 h × 7),14
+Hausübungen & Lernen,10
+"Pflichten (Haushalt, Termine)",5
+"Frei: Freunde, Hobbys, Sport, Handy",34.3
