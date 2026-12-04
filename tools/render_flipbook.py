@@ -12,6 +12,7 @@ Needs:  PyMuPDF, Pillow (pip install pymupdf pillow), typst on PATH.
 from __future__ import annotations
 
 import argparse
+import datetime
 import io
 import json
 import re
@@ -32,7 +33,7 @@ QUALITY = {480: 78, 720: 78, 1200: 75}
 # Paper: 80 g/m2 uncoated book paper is about 0.1 mm per sheet; softcover board about 0.3 mm.
 SHEET_MM = 0.1
 COVER_MM = 0.3
-RELEASE_PDF_URL = "https://github.com/desquerteur/lernen-lernen/releases/download/v1.0/lernen-lernen-v1.0.pdf"
+RELEASE_PDF_URL = "https://github.com/desquerteur/lernen-lernen/releases/download/flipbook-latest/lernen-lernen.pdf"
 
 
 def to_webp(img: Image.Image, width: int, path: Path, quality: int) -> int:
@@ -56,11 +57,25 @@ def is_blank(img: Image.Image) -> bool:
     return min(small.get_flattened_data() if hasattr(small, "get_flattened_data") else small.getdata()) > 245
 
 
+def git_short_sha() -> str:
+    r = subprocess.run(["git", "rev-parse", "--short=7", "HEAD"], cwd=ROOT, capture_output=True, text=True)
+    return r.stdout.strip() if r.returncode == 0 and r.stdout.strip() else "dev"
+
+
+def version_tag() -> str:
+    """Newest reachable release tag like v1.0 -> '1.0'; '1.0' if there is none."""
+    r = subprocess.run(["git", "describe", "--tags", "--abbrev=0", "--match", "v[0-9]*"], cwd=ROOT,
+                       capture_output=True, text=True)
+    t = r.stdout.strip()
+    return t[1:] if r.returncode == 0 and t.startswith("v") else "1.0"
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--pdf", default=str(ROOT / "build/release/lernen-lernen-v1.0.pdf"))
+    ap.add_argument("--pdf", default=str(ROOT / "build/lernen-lernen.pdf"))
     ap.add_argument("--out", default=str(ROOT / "build/flipbook"))
     ap.add_argument("--pdf-url", default=RELEASE_PDF_URL)
+    ap.add_argument("--build-id", default=None, help="short git commit of the book (default: git rev-parse)")
     args = ap.parse_args()
 
     pdf = Path(args.pdf)
@@ -111,7 +126,9 @@ def main() -> None:
         "title": "Lernen lernen",
         "subtitle": "Ein Nachschlagewerk für Schüler:innen – mit Methoden, Studien und Vorlagen",
         "author": "desquerteur",
-        "version": "1.0",
+        "version": version_tag(),
+        "build": args.build_id or git_short_sha(),
+        "builtAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": pdf.name,
         "pageCount": n,
         "pageSizeMm": [w_mm, h_mm],
