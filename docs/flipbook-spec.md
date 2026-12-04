@@ -29,9 +29,12 @@ imprint and contents), use it in the page indicator.
 
 ## Book model
 
-- Page 1 is the front cover. It sits on a board; the inside of the board is plain paper.
-- Then come the leaves: (2|3), (4|5) … (128|129). Page 130 is the last left page. Opposite it,
+- Page 1 is the front cover. It sits on a board; the inside of the board shows page 2 (the
+  imprint), so the first open spread is (2|3) and every spread keeps even left, odd right.
+- Then come the leaves: (4|5) … (128|129). Page 130 is the last left page. Opposite it,
   the inside of the back board is plain paper, and its outside shows `back.webp`.
+  (Changed 2026-12-04 with the site implementation: a blank inside cover would have shifted
+  every spread to odd-left.)
 - Spread k shows left = even page, right = odd page, as in print.
 - Closed (start): front cover facing the viewer, book slightly tilted (e.g. rotateX 8–12°,
   rotateY −15…−20°), soft shadow underneath, spine visible on the left edge. The first turn opens
