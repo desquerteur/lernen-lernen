@@ -1,6 +1,6 @@
 # Lernen lernen
 
-*Das Nachschlagewerk für Lernen, Schlaf und Zeit* – a German reference book by **desquerteur** on evidence-based learning techniques, sleep, using the bus ride, and planning your time. It includes data charts, a technique lookup table and fill-in templates.
+*Ein Nachschlagewerk für Schüler:innen – mit Methoden, Studien und Vorlagen* – a German reference book by **desquerteur** on evidence-based learning techniques, sleep, using the bus ride, and planning your time. It includes data charts, a technique lookup table and fill-in templates.
 
 One Markdown source builds two editions:
 
