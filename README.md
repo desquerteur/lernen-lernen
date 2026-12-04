@@ -100,3 +100,7 @@ Columns in fill-in tables without an explicit width (a short separator line) get
 
 - Fonts: Source Serif 4 and Source Sans 3 by Adobe, SIL Open Font License 1.1 (`fonts/LICENSE-*.md`)
 - Citation style: `csl/apa.csl` from the Citation Style Language project, CC BY-SA 3.0 (the licence note is inside the file)
+
+## 3D book on the website
+
+`py -3 -I tools/render_flipbook.py` renders the release PDF into `build/flipbook/`. That folder holds the page images (WebP at 480, 720 and 1200 px) and a typographic back cover and spine from `templates/flipbook-extras.typ`. It also holds a `manifest.json` with the page labels and chapters. The website copies this folder. `docs/flipbook-spec.md` describes how the component works.
