@@ -104,3 +104,29 @@ Columns in fill-in tables without an explicit width (a short separator line) get
 ## 3D book on the website
 
 `py -3 -I tools/render_flipbook.py` renders the release PDF into `build/flipbook/`. That folder holds the page images (WebP at 480, 720 and 1200 px) and a typographic back cover and spine from `templates/flipbook-extras.typ`. It also holds a `manifest.json` with the page labels and chapters. The website copies this folder. `docs/flipbook-spec.md` describes how the component works.
+
+## Auto-sync with the website
+
+The 3D book on desquerteur.com follows `main` of this repository on its own. GitHub Actions are not used.
+
+```
+commit to main ──▶ scheduled job on Noriel's PC (every 10 min)
+                   tools/autosync.py in the clone projects/lernen-lernen-buch-sync
+                   ├─ git fetch; new commit? merge --ff-only
+                   ├─ build.py --strict --pdf-only       (both PDFs)
+                   ├─ tools/render_flipbook.py           (page images + manifest, build id = commit)
+                   ├─ GitHub release `flipbook-latest`   (tag moved to the commit; assets replaced:
+                   │    flipbook.tar.gz, manifest.json, lernen-lernen.pdf, lernen-lernen-a4.pdf, sync.json)
+                   └─ POST Netlify build hooks           (site "desquerteur": main + preview branch)
+                                  │
+Netlify build of the site ◀───────┘
+  scripts/content/fetch-flipbook.mjs (copy of docs/site/fetch-flipbook.mjs) downloads
+  manifest.json + flipbook.tar.gz from the release into public/books/lernen-lernen/<build>/
+  and writes src/data/lernen-lernen-book.json; the page imports base path and manifest from there.
+```
+
+- **Scheduled task:** `LernenLernen-BookSync` (Windows Task Scheduler, every 10 minutes while the PC is on, 30 min limit, no overlapping runs). A full run takes about 8 minutes. If the PC is off, the next run after start-up catches up.
+- **State and log:** `build/autosync/state.json` and `build/autosync/autosync.log` in the sync clone. After 5 failed attempts on one commit the job waits for the next commit; `python -I tools/autosync.py --force` retries by hand.
+- **Secrets:** the GitHub token and the two Netlify build-hook ids live in the Windows Credential Manager (via Git Credential Manager), stored once with `tools/setup_sync_secrets.py` (env `GITHUB_TOKEN`, `NETLIFY_AUTH_TOKEN`, `HOOKS=main=main,preview=<branch>`). Re-run it to rotate a token or to add, move or remove a hook.
+- **Numbered editions** (`v1.0`, …) are still made by hand and stay the "latest release" on GitHub; `flipbook-latest` is marked as a pre-release so it never replaces them.
+- **Failure behaviour:** if the download fails during the site build, that build fails and Netlify keeps the previous deploy. A failed book build (strict warnings) is logged and never published.

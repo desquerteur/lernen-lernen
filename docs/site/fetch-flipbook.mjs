@@ -15,41 +15,64 @@
 // The <build> folder changes with every book commit, so the images can be served
 // with immutable caching. A failed download fails the build on purpose: Netlify
 // then keeps the previous deploy instead of publishing a page without the book.
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
-import { spawnSync } from 'node:child_process';
-import { dirname, join } from 'node:path';
+// The tar.gz is unpacked here (no external tar: Windows and Linux behave alike).
+import { mkdir, rm, writeFile } from 'node:fs/promises';
+import { gunzipSync } from 'node:zlib';
+import { dirname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { tmpdir } from 'node:os';
 
 const RELEASE = 'https://github.com/desquerteur/lernen-lernen/releases/download/flipbook-latest/';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const booksDir = join(root, 'public', 'books', 'lernen-lernen');
 const dataFile = join(root, 'src', 'data', 'lernen-lernen-book.json');
 
-async function download(name, to) {
+async function download(name) {
   const res = await fetch(RELEASE + name, {
     headers: { 'User-Agent': 'desquerteur-site' },
-    signal: AbortSignal.timeout(120000),
+    signal: AbortSignal.timeout(180000),
   });
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${RELEASE + name}`);
-  await writeFile(to, Buffer.from(await res.arrayBuffer()));
+  return Buffer.from(await res.arrayBuffer());
 }
 
-const tmp = join(tmpdir(), `flipbook-${process.pid}`);
-await mkdir(tmp, { recursive: true });
-await download('manifest.json', join(tmp, 'manifest.json'));
-const manifest = JSON.parse(await readFile(join(tmp, 'manifest.json'), 'utf8'));
+/** Unpacks a plain (ustar/pax) tar buffer into dir; regular files only. */
+async function untar(buf, dir) {
+  let pos = 0;
+  let count = 0;
+  const base = normalize(dir + sep);
+  while (pos + 512 <= buf.length) {
+    const header = buf.subarray(pos, pos + 512);
+    if (header.every((b) => b === 0)) break; // end-of-archive blocks
+    const name = header.toString('utf8', 0, 100).replace(/\0.*$/s, '');
+    const prefix = header.toString('utf8', 345, 500).replace(/\0.*$/s, '');
+    const size = parseInt(header.toString('utf8', 124, 136).replace(/\0.*$/s, '').trim() || '0', 8);
+    const type = String.fromCharCode(header[156]);
+    pos += 512;
+    const full = (prefix ? prefix + '/' : '') + name;
+    if (type === '0' || type === '\0') {
+      const target = normalize(join(dir, full));
+      if (!target.startsWith(base)) throw new Error(`refusing to write outside ${dir}: ${full}`);
+      await mkdir(dirname(target), { recursive: true });
+      await writeFile(target, buf.subarray(pos, pos + size));
+      count++;
+    } // directories are created on demand; pax headers and others are skipped
+    pos += Math.ceil(size / 512) * 512;
+  }
+  return count;
+}
+
+const manifest = JSON.parse((await download('manifest.json')).toString('utf8'));
 const build = String(manifest.build || 'dev').replace(/[^a-z0-9.-]/gi, '');
 const target = join(booksDir, build);
 
+const archive = await download('flipbook.tar.gz');
 await rm(booksDir, { recursive: true, force: true });
 await mkdir(target, { recursive: true });
-await download('flipbook.tar.gz', join(tmp, 'flipbook.tar.gz'));
-const tar = spawnSync('tar', ['-xzf', join(tmp, 'flipbook.tar.gz'), '-C', target], { stdio: 'inherit' });
-if (tar.status !== 0) throw new Error('tar failed to extract flipbook.tar.gz');
-await rm(tmp, { recursive: true, force: true });
+const files = await untar(gunzipSync(archive), target);
+if (files < manifest.pageCount) throw new Error(`archive had only ${files} files for ${manifest.pageCount} pages`);
 
+await mkdir(dirname(dataFile), { recursive: true });
 await writeFile(dataFile, JSON.stringify({ base: `/books/lernen-lernen/${build}/`, manifest }, null, 1) + '\n');
 console.log(
-  `flipbook: ${manifest.pageCount} pages, build ${build} (${manifest.builtAt}) -> public/books/lernen-lernen/${build}/`,
+  `flipbook: ${manifest.pageCount} pages, ${files} files, build ${build} (${manifest.builtAt}) -> public/books/lernen-lernen/${build}/`,
 );
