@@ -176,10 +176,19 @@ def sync(st: dict, sha: str) -> None:
                "published_at": dt.datetime.now().isoformat(timespec="seconds")})
 
 
+def pid_alive(pid: str) -> bool:
+    """True if a process with this id exists (Windows: tasklist)."""
+    if not pid.isdigit():
+        return False
+    r = subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/NH"], capture_output=True, text=True)
+    return pid in r.stdout
+
+
 def main() -> int:
     STATE_DIR.mkdir(parents=True, exist_ok=True)
-    if LOCK.exists() and (dt.datetime.now().timestamp() - LOCK.stat().st_mtime) < 3600:
+    if LOCK.exists() and (dt.datetime.now().timestamp() - LOCK.stat().st_mtime) < 3600 and pid_alive(LOCK.read_text().strip()):
         return 0  # another run is still going
+    # A lock whose process is gone (killed run, 2026-12-05) must not block the next hour.
     LOCK.write_text(str(os.getpid()))
     st = load_state()
     force = "--force" in sys.argv
