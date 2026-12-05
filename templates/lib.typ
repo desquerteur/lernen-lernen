@@ -60,6 +60,45 @@
   }
 })
 
+// ---------- Cover chart ----------
+// Savings when relearning after 20 min … 31 days: Ebbinghaus 1885 and the replication by
+// Murre & Dros 2015 – the same data as figure 1.1 (data/gehirn-vergessenskurve.csv, which
+// starts with a "# source:" comment line). Log-scaled time axis, 0–70 % savings.
+#let cover-paper = rgb("#f5f6f8")
+#let cover-chart(w, h) = {
+  let rows = csv(bytes(read("/data/gehirn-vergessenskurve.csv").split("\n").filter(l => not l.starts-with("#")).join("\n"))).slice(1)
+  let hours = rows.map(r => float(r.at(1)))
+  let ebb = rows.map(r => float(r.at(2)))
+  let dros = rows.map(r => float(r.at(3)))
+  let labels = rows.map(r => r.at(0))
+  let lx(hh) = (calc.log(hh, base: 10) + 0.6) / 3.6
+  let ly(s) = 1 - s / 0.7
+  layout(size => {
+    let cw = if type(w) == ratio { size.width * w } else { w }
+    let series(ys, col, dashed: false) = {
+      let pts = range(ys.len()).map(i => (cw * lx(hours.at(i)), h * ly(ys.at(i))))
+      place(top + left, curve(
+        stroke: (paint: col, thickness: 2pt, dash: if dashed { "dashed" } else { none }),
+        curve.move(pts.at(0)), ..pts.slice(1).map(p => curve.line(p))))
+      for p in pts {
+        place(top + left, dx: p.at(0) - 2.4pt, dy: p.at(1) - 2.4pt, circle(radius: 2.4pt, fill: col, stroke: 1pt + cover-paper))
+      }
+    }
+    block(width: cw, height: h)[
+      #set text(font: sans, size: 7.5pt, fill: muted)
+      #for s in (0.0, 0.25, 0.5) {
+        place(top + left, dy: h * ly(s), line(length: cw, stroke: 0.4pt + rule))
+        place(top + left, dx: -11mm, dy: h * ly(s) - 4pt, box(width: 9mm, align(right, [#str(int(s * 100)) %])))
+      }
+      #for i in range(hours.len()) {
+        place(top + left, dx: cw * lx(hours.at(i)) - 8mm, dy: h + 2mm, box(width: 16mm, align(center, labels.at(i))))
+      }
+      #series(dros, muted, dashed: true)
+      #series(ebb, accent)
+    ]
+  })
+}
+
 #let callout(kind, body) = {
   let s = callout-styles.at(kind)
   block(
@@ -235,23 +274,27 @@
   show <refs>: set text(size: 8.6pt)
 
   // ================= Cover =================
-  page(margin: (x: 20mm, top: 30mm, bottom: 22mm), header: none, footer: none, numbering: none)[
-    #block(width: 100%, line(length: 100%, stroke: 0.6pt + rule-dark))
-    #v(1fr)
-    #text(font: sans, size: 10pt, weight: "semibold", fill: accent, tracking: 0.2em, upper("Lernen · Schlaf · Zeit"))
+  // "Vergessenskurve" (chosen by Noriel on 5 Dec 2026 from covers/candidates/03): the book's own
+  // Ebbinghaus / Murre & Dros chart as the hero, on the light paper tone.
+  page(margin: (x: 18mm, top: 24mm, bottom: 18mm), header: none, footer: none, numbering: none, fill: cover-paper)[
+    #text(font: sans, size: 9pt, weight: "semibold", fill: accent, tracking: 0.22em, upper("Lernen · Schlaf · Zeit"))
+    #v(5mm)
+    #block(text(font: sans, size: 52pt, weight: "bold", fill: ink, hyphenate: false, tracking: -0.02em)[#title])
     #v(4mm)
-    #block(text(font: sans, size: 46pt, weight: "bold", fill: ink, hyphenate: false, tracking: -0.01em)[#title])
-    #v(1mm)
-    #block(line(length: 26mm, stroke: 3pt + accent))
-    #v(6mm)
-    #block(width: 85%, text(font: serif, size: 15pt, fill: muted, hyphenate: false)[#subtitle])
-    #v(2fr)
+    #block(width: 92%, par(justify: false, text(font: serif, size: 13pt, fill: muted, hyphenate: false)[#subtitle]))
+    #v(1fr)
+    #block(inset: (left: 12mm, right: 4mm), cover-chart(100%, 78mm))
+    #v(14mm)
+    #block(width: 100%)[
+      #set text(font: sans, size: 7.5pt, fill: muted)
+      #set par(leading: 0.6em, justify: false)
+      Wie viel vom Gelernten nach 20 Minuten bis 31 Tagen noch da ist – Ebbinghaus 1885 (#text(fill: accent, weight: "semibold")[blau]) und die Replikation von Murre & Dros 2015 (gestrichelt). Abbildung 1.1 im Buch.
+    ]
+    #v(1fr)
     #grid(columns: (1fr, auto), align: (left + bottom, right + bottom),
       text(font: sans, size: 12pt, weight: "semibold", fill: ink)[#author],
       text(font: sans, size: 8pt, fill: muted)[#version],
     )
-    #v(3mm)
-    #block(width: 100%, line(length: 100%, stroke: 0.6pt + rule-dark))
   ]
 
   // ================= Imprint =================

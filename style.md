@@ -69,7 +69,7 @@ All fonts are bundled in `fonts/` (SIL Open Font License, licence files next to 
 | Tables | 8.6 pt, header Sans Semibold | same | 0.92 rem Sans |
 | Running header | Sans 7.8 pt muted: chapter number (accent) + title · book title right, hairline below | same | – |
 | Page number | Sans 8 pt muted, centred in the footer | same | – |
-| Cover title | Sans Bold 46 pt; kicker Sans Semibold 10 pt tracking 0.2 em; subtitle Serif 15 pt muted | same | clamp(2.8 rem, 8 vw, 4.4 rem) |
+| Cover title | Sans Bold 52 pt; kicker Sans Semibold 9 pt tracking 0.22 em; subtitle Serif 13 pt muted; chart 78 mm high | same | clamp(2.8 rem, 8 vw, 4.4 rem) |
 
 ## Page and layout
 
@@ -85,7 +85,7 @@ Web: sticky top bar 3.5 rem; sidebar 18 rem (off-canvas below 64 rem viewport wi
 
 ## Structure in the PDF
 
-1. Cover – typographic only: hairline, kicker "NACHSCHLAGEWERK", title, accent rule, subtitle, author bottom left, build version bottom right, hairline.
+1. Cover ("Vergessenskurve", chosen 5 Dec 2026 from `covers/candidates/03`) – page fill `#f5f6f8`; kicker "LERNEN · SCHLAF · ZEIT" (accent, 9 pt, tracking 0.22 em), title Sans Bold 52 pt, subtitle Serif 13 pt muted, then the Ebbinghaus / Murre & Dros savings chart (`cover-chart` in `lib.typ`, same data as figure 1.1, accent line + muted dashed line, 7.5 pt labels), a 7.5 pt caption, author bottom left, build version bottom right. The back cover and spine for the 3D book (`templates/flipbook-extras.typ`) use the same page fill, no frame lines.
 2. Imprint – title, disclaimer, colophon, rights, version (from `metadata.yaml`).
 3. Contents – chapters (Sans Semibold) and sections (depth 2) with dot leaders.
 4. Main matter – page numbers restart at 1. Every chapter starts on a new page (opener with label, title and rule, no running header on that page).

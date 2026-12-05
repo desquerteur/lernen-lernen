@@ -1,8 +1,8 @@
 # Cover candidates
 
-Ten cover concepts (front, back, spine) for Noriel to pick from, 5 Dec 2026. Nothing here is part of
-the book build until one is chosen; then its front goes into `templates/lib.typ` (cover page) and its
-back/spine into `templates/flipbook-extras.typ`.
+Ten cover concepts (front, back, spine) for Noriel to pick from, 5 Dec 2026. **He chose 03
+Vergessenskurve** (5 Dec 2026, 18:36); its front lives in `templates/lib.typ` (cover page, `cover-chart`)
+and its back/spine in `templates/flipbook-extras.typ`. The other nine stay here as sources only.
 
 - `_lib.typ` – shared text (title, subtitle, author, blurb, facts from the back cover), colours, fonts,
   the standard back cover and spine, and `emit()` which outputs four pages: front, back, spine, wrap.
