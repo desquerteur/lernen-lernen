@@ -3,7 +3,7 @@
 Single source of truth for colours, fonts, sizes and spacing. Change a value here first, then in the file named next to it:
 PDF → `templates/lib.typ`, web → `web/style.css`, charts → `charts/style.py`.
 
-Design rules: purely typographic, no illustrations, icons, emoji or photos. The only images are data charts. One accent colour (blue); the four callout colours are used only for the callout boxes.
+Interior: no illustrations, icons, emoji or photos; the only images are data charts. The author-approved cover is the sole exception, with an abstract orbit drawn as vectors. The interior accent is blue; the four callout colours are used only for callouts.
 
 ## Colours
 
@@ -69,7 +69,7 @@ All fonts are bundled in `fonts/` (SIL Open Font License, licence files next to 
 | Tables | 8.6 pt, header Sans Semibold | same | 0.92 rem Sans |
 | Running header | Sans 7.8 pt muted: chapter number (accent) + title · book title right, hairline below | same | – |
 | Page number | Sans 8 pt muted, centred in the footer | same | – |
-| Cover title | Sans Bold 52 pt; kicker Sans Semibold 9 pt tracking 0.22 em; subtitle Serif 13 pt muted; chart 78 mm high | same | clamp(2.8 rem, 8 vw, 4.4 rem) |
+| Cover title | Sans Bold 50 pt / -0.035 em; kicker Sans Semibold 9 pt / 0.13 em; Sans deck 13 pt | scaled from 17×24 master | clamp(2.8 rem, 8 vw, 4.4 rem) |
 
 ## Page and layout
 
@@ -85,11 +85,19 @@ Web: sticky top bar 3.5 rem; sidebar 18 rem (off-canvas below 64 rem viewport wi
 
 ## Structure in the PDF
 
-1. Cover ("Vergessenskurve", chosen 5 Dec 2026 from `covers/candidates/03`) – page fill `#f5f6f8`; kicker "LERNEN · SCHLAF · ZEIT" (accent, 9 pt, tracking 0.22 em), title Sans Bold 52 pt, subtitle Serif 13 pt muted, then the Ebbinghaus / Murre & Dros savings chart (`cover-chart` in `lib.typ`, same data as figure 1.1, accent line + muted dashed line, 7.5 pt labels), a 7.5 pt caption, author bottom left, build version bottom right. The back cover and spine for the 3D book (`templates/flipbook-extras.typ`) use the same page fill, no frame lines.
+1. Cover ("Nachtorbit", Code 03+04 approved 6 Dec 2026) – dark orbit front, light back, one wavy vector cut behind all type. The original German back-cover text and four facts are unchanged. Display the build version on the imprint and in the flipbook manifest.
 2. Imprint – title, disclaimer, colophon, rights, version (from `metadata.yaml`).
 3. Contents – chapters (Sans Semibold) and sections (depth 2) with dot leaders.
 4. Main matter – page numbers restart at 1. Every chapter starts on a new page (opener with label, title and rule, no running header on that page).
 5. Chapters `00-*` (foreword) and `99-*` (bibliography) are unnumbered. Chapters 1–8 are numbered, sections `N.M`, figures `Abbildung N.M` (counted per chapter).
+
+## Nachtorbit cover
+
+The 347.1 × 240 mm trim-only master uses a 170 mm back, 7.1 mm reference spine and 170 mm front. The PDF, flat proof and rendered 3D assets all use `templates/cover.typ`; A4 scales the front master, and the flipbook scales only the spine width when page count changes. The single SVG cut is cropped at the physical panel seams, so it remains aligned from panel to panel. All text is drawn above the vector, never clipped by the cut. The cut stays within x 154–187 mm and clears both spine text zones.
+
+- Front: navy `#202a44`, ivory `#f2ebdf`, gold `#edd596`, and orbit/rules `#7180a3`. Content rail 19 mm, title y 45 mm, subtitle y 71 mm, 132 × 103 mm orbit at y 93 mm, author y 217 mm.
+- Back: pale `#e7e9ed`, ink `#262c3b`, blue `#3f5295`, rule `#8d97b0`. Rail x 19 mm, kicker at y 40 mm, body Serif 14/10.5 pt, facts Sans 10 pt, author at y 210 mm.
+- Spine: the wave crosses only the middle; the 10 pt title and 8 pt author remain ivory on navy, with 20 mm end clearance. The orbit is symbolic, not a data chart. The flat proof has no production bleed or printer-confirmed spine.
 
 ## Tables
 

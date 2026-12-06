@@ -55,7 +55,8 @@ charts/*.py            one script per chart → figures/NAME.{svg,pdf,png}
 figures/               generated charts (PDF edition uses .pdf, web uses .svg)
 metadata.yaml          title, subtitle, author, rights, disclaimer, colophon
 templates/book.typ     Pandoc → Typst template
-templates/lib.typ      the whole PDF design (page, headings, callouts, tables, cover, contents)
+templates/lib.typ      the PDF interior and front-cover assembly
+templates/cover.typ    shared vector cover panels and typography
 filters/divs.lua       Pandoc filter: callout/template divs → Typst calls or labelled HTML
 web/page.html          HTML page shell (placeholders {{...}})
 web/style.css          web design (light/dark, responsive, print)
@@ -103,7 +104,7 @@ Columns in fill-in tables without an explicit width (a short separator line) get
 
 ## 3D book on the website
 
-`py -3 -I tools/render_flipbook.py` renders the release PDF into `build/flipbook/`. That folder holds the page images (WebP at 480, 720 and 1200 px) and a typographic back cover and spine from `templates/flipbook-extras.typ`. It also holds a `manifest.json` with the page labels and chapters. The website copies this folder. `docs/flipbook-spec.md` describes how the component works.
+`py -3 -I tools/render_flipbook.py` renders the release PDF into `build/flipbook/`. That folder holds the page images (WebP at 480, 720 and 1200 px) and the matching back cover and spine from `templates/flipbook-extras.typ`, using the same vector master as the PDF front. It also holds a `manifest.json` with page labels, chapters and cover asset paths. The scheduled sync publishes those assets; Netlify fetches them during the website build. `docs/flipbook-spec.md` describes how the component works.
 
 ## Auto-sync with the website
 
@@ -130,3 +131,5 @@ Netlify build of the site ◀───────┘
 - **Secrets:** the GitHub token and the two Netlify build-hook ids live in the Windows Credential Manager (via Git Credential Manager), stored once with `tools/setup_sync_secrets.py` (env `GITHUB_TOKEN`, `NETLIFY_AUTH_TOKEN`, `HOOKS=main=main,preview=<branch>`). Re-run it to rotate a token or to add, move or remove a hook.
 - **Numbered editions** (`v1.0`, …) are still made by hand and stay the "latest release" on GitHub; `flipbook-latest` is marked as a pre-release so it never replaces them.
 - **Failure behaviour:** if the download fails during the site build, that build fails and Netlify keeps the previous deploy. A failed book build (strict warnings) is logged and never published.
+
+For a local, trim-only full-wrap proof: `typst compile --root . --font-path fonts templates/cover-wrap.typ build/cover-nachtorbit-wrap.pdf`.

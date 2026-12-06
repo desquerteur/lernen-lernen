@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="347.1mm" height="240mm" viewBox="0 0 347.1 240">
+  <!-- One continuous shape, behind the text layer. Back/front copy rails lie outside x=154..187. -->
+  <path fill="#e7e9ed" d="M0 0H161
+    C154 9 154 13 158 20
+    C163 28 163 38 162 44
+    C161 53 187 53 187 64
+    C187 76 158 78 158 94
+    C158 106 183 108 183 118
+    C183 128 154 130 154 143
+    C154 156 187 155 187 168
+    C187 180 162 180 162 192
+    C162 199 167 202 166 209
+    C166 221 162 224 162 231
+    C162 235 161 239 159 240H0Z"/>
+</svg>

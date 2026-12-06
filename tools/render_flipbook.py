@@ -27,7 +27,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import find_tool, version_string  # noqa: E402  (same tool lookup and version line as the book build)
+from build import find_tool  # noqa: E402
 WIDTHS = (480, 720, 1200)  # 480: quick placeholder while flipping, 720: phone / 1x spread, 1200: hi-dpi + zoom
 QUALITY = {480: 78, 720: 78, 1200: 75}
 # Paper: 80 g/m2 uncoated book paper is about 0.1 mm per sheet; softcover board about 0.3 mm.
@@ -109,8 +109,7 @@ def main() -> None:
     spine_mm = round(sheets * SHEET_MM + 2 * COVER_MM, 1)
     with tempfile.TemporaryDirectory() as tmp:
         cmd = [find_tool("typst"), "compile", "--root", str(ROOT), "--font-path", str(ROOT / "fonts"),
-               "--input", f"spine-mm={spine_mm}", "--input", f"pages={n}",
-               "--input", f"version=v{version_tag()} · {version_string()}",
+               "--input", f"spine-mm={spine_mm}",
                "--format", "png", "--ppi", str(round(WIDTHS[-1] / (w_mm / 25.4))),
                str(ROOT / "templates/flipbook-extras.typ"), str(Path(tmp) / "x-{p}.png")]
         subprocess.run(cmd, check=True)
