@@ -1,6 +1,6 @@
-"""Generate book/08-vorlagen.md (fill-in templates for A4 print and HTML).
+"""Generate book/09-vorlagen.md (fill-in templates for A4 print and HTML).
 
-Usage: py -I tools/gen08.py book/08-vorlagen.md
+Usage: py -I tools/gen_templates.py book/09-vorlagen.md
 
 Every template is a Pandoc fenced div `::: vorlage`; templates are separated by an
 empty `::: seitenumbruch` div that the build turns into a page break (print) or a

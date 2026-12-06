@@ -492,7 +492,7 @@ Bevor du irgendeine Technik probierst: Leg dir zwei Wochen lang einen Block nebe
 
 ## Dein Schlaftagebuch {#schlaftagebuch}
 
-Alle Techniken in diesem Kapitel bringen nur dann etwas, wenn du weißt, ob sie bei *dir* wirken. Dafür gibt es ein einfaches Werkzeug: das **Schlaftagebuch**. Schlafforscherinnen und Schlafforscher haben sich sogar auf ein Standard-Tagebuch geeinigt, den „Consensus Sleep Diary“ [@carney2012consensus]. Die wichtigsten Fragen daraus stecken in der Vorlage am Ende dieses Buchs ([Kapitel 8](#vorlagen)):
+Alle Techniken in diesem Kapitel bringen nur dann etwas, wenn du weißt, ob sie bei *dir* wirken. Dafür gibt es ein einfaches Werkzeug: das **Schlaftagebuch**. Schlafforscherinnen und Schlafforscher haben sich sogar auf ein Standard-Tagebuch geeinigt, den „Consensus Sleep Diary“ [@carney2012consensus]. Die wichtigsten Fragen daraus stecken in der Vorlage am Ende dieses Buchs ([Kapitel 9](#vorlagen)):
 
 - Wann bin ich ins Bett gegangen, wann hab ich das Licht ausgemacht?
 - Wie lange hab ich ungefähr zum Einschlafen gebraucht?

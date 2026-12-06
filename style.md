@@ -89,7 +89,7 @@ Web: sticky top bar 3.5 rem; sidebar 18 rem (off-canvas below 64 rem viewport wi
 2. Imprint – title, disclaimer, colophon, rights, version (from `metadata.yaml`).
 3. Contents – chapters (Sans Semibold) and sections (depth 2) with dot leaders.
 4. Main matter – page numbers restart at 1. Every chapter starts on a new page (opener with label, title and rule, no running header on that page).
-5. Chapters `00-*` (foreword) and `99-*` (bibliography) are unnumbered. Chapters 1–8 are numbered, sections `N.M`, figures `Abbildung N.M` (counted per chapter).
+5. Chapters `00-*` (foreword) and `99-*` (bibliography) are unnumbered. Chapters 1–9 are numbered, sections `N.M`, figures `Abbildung N.M` (counted per chapter).
 
 ## Nachtorbit cover
 

@@ -118,7 +118,7 @@ Ehrlicher Hinweis: Dass Abfragen und verteiltes Wiederholen wirken, ist sehr gut
 2. Leg *einen* Stapel für das Fach an, in dem du am meisten auswendig lernen musst (Vokabeln, Formeln, Definitionen).
 3. Schreib jeden Tag nach der Schule 5 bis 10 Karten zum Stoff vom Tag.
 4. Wiederhole jeden Tag die fälligen Karten, zum Beispiel im Bus.
-5. Nach zwei Wochen: Wie viele Karten kannst du noch? Wie hat sich die nächste Wiederholung im Unterricht angefühlt? Trag es im Technik-Tester ([Kapitel 8](#vorlagen)) ein.
+5. Nach zwei Wochen: Wie viele Karten kannst du noch? Wie hat sich die nächste Wiederholung im Unterricht angefühlt? Trag es im Technik-Tester ([Kapitel 9](#vorlagen)) ein.
 :::
 
 ### Quizlet {#quizlet}
@@ -194,7 +194,7 @@ Für die Planung brauchst du kein besonderes Programm. Der Kalender, der auf dei
 
 Für To-dos gilt: Eine einfache Liste schlägt jedes komplizierte System. Ob in einer App, in der Notizen-App oder auf Papier ist egal. Eine besondere Liste empfehle ich trotzdem: die **To-do-Liste vor dem Schlafen**. In einer Laborstudie schliefen junge Erwachsene, die vor dem Zubettgehen fünf Minuten lang ihre To-dos für die nächsten Tage aufschrieben, schneller ein als die, die über bereits erledigte Dinge schrieben [@scullin2018effects]. Mehr dazu in [Kapitel 3](#schlaf).
 
-Wenn dir Papier lieber ist: Die Wochenplan-Vorlage in [Kapitel 8](#vorlagen) ist genau dafür gemacht.
+Wenn dir Papier lieber ist: Die Wochenplan-Vorlage in [Kapitel 9](#vorlagen) ist genau dafür gemacht.
 
 ## Notizen: Obsidian und Co. {#notizen}
 
@@ -235,7 +235,7 @@ Es gibt sogar einen Namen für das Problem, wenn man es zu ernst nimmt: **Orthos
 
 **Meine Empfehlung:**
 
-- Du brauchst keinen Tracker. Ein **Schlaftagebuch** auf Papier ist für den Alltag genauso hilfreich und kostet nichts. Die Vorlage für zwei Wochen ist in [Kapitel 8](#vorlagen), die Erklärung in [Kapitel 3](#schlaftagebuch).
+- Du brauchst keinen Tracker. Ein **Schlaftagebuch** auf Papier ist für den Alltag genauso hilfreich und kostet nichts. Die Vorlage für zwei Wochen ist in [Kapitel 9](#vorlagen), die Erklärung in [Kapitel 3](#schlaftagebuch).
 - Wenn du schon einen Tracker hast: Schau dir **Schlafenszeit, Aufwachzeit und Regelmäßigkeit** an. Gerade regelmäßiger Schlaf hing in einer Studie mit Tracker-Daten von Studierenden mit besseren Noten zusammen [@okano2019sleep].
 - Ignorier Schlafphasen und Schlaf-Scores. Wenn du dich ausgeschlafen fühlst, ist das wichtiger als jede Zahl.
 - Leg das Handy für den Tracker nicht ins Bett. Was das Handy im Bett anrichtet, steht in [Kapitel 3](#schlaf).

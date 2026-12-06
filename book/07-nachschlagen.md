@@ -38,7 +38,7 @@ So gehst du vor:
 
 1. **Such dein Problem in der Spalte „Wofür“.** Du vergisst Vokabeln nach einer Woche? Du kannst abends nicht einschlafen? Du bist in der ersten Stunde immer müde? Markier die Zeilen, die passen.
 2. **Sortier nach Evidenz und Aufwand.** Fang mit dem an, was **stark belegt** und **wenig Aufwand** ist. Das bringt am meisten für am wenigsten Mühe.
-3. **Eine Technik pro Woche.** Trag sie im Technik-Tester ([Kapitel 8](#vorlagen)) ein und probier sie mindestens eine Woche lang aus, bei Schlaf-Techniken besser zwei.
+3. **Eine Technik pro Woche.** Trag sie im Technik-Tester ([Kapitel 9](#vorlagen)) ein und probier sie mindestens eine Woche lang aus, bei Schlaf-Techniken besser zwei.
 4. **Bewerten und eintragen.** Am Ende der Woche gibst du ihr eine Note in der Spalte „Mein Ergebnis“.
 5. **Behalten oder streichen.** Was gut funktioniert, wird Teil deines Alltags. Was nichts bringt, streichst du ohne schlechtes Gewissen.
 

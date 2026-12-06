@@ -413,7 +413,7 @@ Und wenn es einfach nur daliegt? 2017 behauptete eine viel zitierte Studie, dass
 
 ## Mein Lernsystem für eine Schulwoche {#lernsystem}
 
-Einzelne Methoden sind schön, aber im Alltag brauchst du ein System, das ohne viel Nachdenken läuft. So kombiniere ich die stärksten Methoden aus diesem Kapitel. Nimm es als Startpunkt und pass es an deinen Stundenplan an. Eine leere Vorlage findest du in Kapitel 8.
+Einzelne Methoden sind schön, aber im Alltag brauchst du ein System, das ohne viel Nachdenken läuft. So kombiniere ich die stärksten Methoden aus diesem Kapitel. Nimm es als Startpunkt und pass es an deinen Stundenplan an. Eine leere Vorlage findest du in Kapitel 9.
 
 **Jeden Schultag (20–40 Minuten):**
 
