@@ -1,49 +1,48 @@
-# Nach den Sommerferien wieder reinkommen {#sommerferien}
+# Wiederholen in der Schulzeit und in den Ferien {#sommerferien}
 
-Nach den Sommerferien hatte ich vieles vom letzten Schuljahr nicht mehr parat. Also musste ich alten Stoff nachholen, während in der Schule schon neuer dazukam.
+Nach den Sommerferien hatte ich vieles vom letzten Schuljahr nicht mehr parat. In der Schule kam schon neuer Stoff dazu. Wo hätte ich da anfangen sollen? Heute würde ich mir vor den Ferien eine Aufgabe im Heft markieren, die ich im Herbst noch können will.
 
-„Alles vom letzten Jahr“ ist kein Plan. Wenn du etwas auffrischen willst, fang mit einer Aufgabe an, an der du merkst, wo du hängen bleibst.
+## In der Schulzeit: Was von letzter Woche brauche ich heute? {#sommerferien-abruf}
 
-## Vergessen in den Ferien alle gleich viel? {#sommerferien-forschung}
+Am Montag habt ihr in Englisch zum ersten Mal über das Wochenende erzählt. Bei „Ich bin ins Kino gegangen“ hast du *I go to the cinema* geschrieben. In der Korrektur steht *went*.
 
-Nein. In einer Studie aus ländlichen Regionen Österreichs lösten 110 Schüler:innen zwischen 10 und 12 Jahren vor und nach neun Wochen Sommerferien Testaufgaben. Im Schnitt schnitten sie danach bei Kopfrechenaufgaben und Rechtschreibung schlechter ab, beim Lesen aber besser. Neun Wochen nach Schulbeginn hatte die Gruppe die Rückgänge bei Rechnen und Rechtschreibung im Schnitt aufgeholt [@paechter2015summer]. Das ist ein Befund für diese Gruppe und diese Tests, keine Vorhersage für deine Klasse.
+**Am Dienstag** deckst du den englischen Satz zu und erzählst noch einmal, wo du am Wochenende warst. Schau erst danach nach. Das ist [Active Recall](#active-recall).
 
-US-Daten aus den Klassen 1 bis 8 zeigen, wie unterschiedlich die Verläufe in denselben Tests sein können: Manche hielten in den Ferien ungefähr ihr Lerntempo aus dem Schuljahr, andere verloren einen großen Teil ihres vorherigen Zuwachses [@atteberry2021summer]. Mit einem anderen US-Test fanden Forschende im Mittel stärkere Rückgänge in Mathe als im Lesen [@briggs2022summer]. Das heißt weder, dass Lesen immer gleich bleibt, noch, dass alle in Mathe schlechter werden.
+**Am Freitag** schreibst du für die Hausübung einen kurzen Text über einen Ausflug. Bau einen Satz mit *go* in der Vergangenheit ein. Wenn dir *went* von selbst einfällt, hast du die Wiederholung mit der Hausübung schon erledigt.
 
-::: studie
-**Was misst so ein Test?** Workman und Kollegen verglichen drei neuere US-Datensätze mit Grundschulkindern. Auf manchen Tests sahen die Rückgänge deutlich aus; auf anderen waren sie kleiner oder nicht zu sehen [@workman2023summer]. Wenn du hörst, Schüler:innen würden im Sommer pauschal „Monate“ an Wissen verlieren, frag: Welche Altersgruppe? Welches Fach? Welcher Test? Ein Testwert verrät dir auch nicht, welche Seiten in *deinem* Heft du nachholen musst.
-:::
+So kannst du [verteilt wiederholen](#spaced-repetition), auch wenn du keinen eigenen Lerntermin mehr unterbringst. Die Wochentage sind ein Beispiel. Wenn du noch gar nicht weißt, wann du die Vergangenheit brauchst, hilft dir die Karte mit *go – went* allein nicht weiter. Dann schau dir an, [wie du eine Lücke eingrenzt](#aufholen).
 
-Warum *ich* hängen geblieben bin, sagen die Studien nicht. Vielleicht konnte ich den Stoff vorher schon nicht sicher. Vielleicht ist mir bei der ersten Aufgabe nur der Einstieg nicht eingefallen.
+## Welche Fächer soll ich wiederholen? {#sommerferien-plan}
 
-## Erst ausprobieren, dann nachschauen {#sommerferien-abruf}
+In den kurzen Ferien schau ich zuerst auf den Kalender. Steht gleich danach eine Schularbeit an, probier ich früh genug eine Aufgabe aus dem Prüfungsstoff, damit Zeit für einen zweiten Versuch bleibt. Sonst lass ich das Heft zu.
 
-Versuch zuerst eine Aufgabe ohne Vorlage. Beim Vergleichen siehst du, *welcher Schritt* fehlt. Genau darum geht es beim [Active Recall](#active-recall): abrufen, nicht noch eine Prüfung schreiben.
+Vor den Sommerferien würde ich fragen: **Was brauche ich im Herbst, um überhaupt mitzukommen?**
 
-In einer US-Studie mit Achtklässler:innen blieben Fakten aus dem Geschichtsunterricht im späteren Test besser hängen, wenn die Jugendlichen sie zuerst abriefen und anschließend die richtige Antwort bekamen, statt sie nur erneut zu lesen [@carpenter2009history]. Beim [verteilten Wiederholen](#spaced-repetition) lässt du zwischen den Versuchen Zeit. In einem Experiment mit Faktenwissen hing der günstigste Abstand davon ab, wie lange der Stoff danach behalten werden sollte. Es gibt also keinen festen Rhythmus, den du für jeden Stoff übernehmen musst [@cepeda2008spacing].
+- **Mathe und Sprachen:** Wenn du im Herbst Gleichungen mit Klammern brauchst und schon beim Ausmultiplizieren hängen bleibst, fang damit an. Für Englisch könntest du üben, von einem Ferientag in der Vergangenheit zu erzählen.
+- **Geo:** Eine Liste von Hauptstädten würde ich liegen lassen, wenn das Thema abgeschlossen ist. Brauchst du im Herbst wieder den Maßstab, probier an einer Wanderkarte, wie weit es von einem Ort zum nächsten ist.
 
-Das ist kein Beweis für einen bestimmten Ferienplan. In einem US-Feldexperiment mit Schüler:innen der dritten bis neunten Klasse führte das Angebot eines Online-Matheprogramms zusammen mit einem Laptop zwar laut Befragung zu mehr Beschäftigung mit Mathe zu Hause. Bei den späteren Leistungstests fand die Studie aber keinen klaren Vorteil [@lynch2017summer]. Mehr Zeit in einer App ist nicht automatisch mehr Können.
+Wenn du unsicher bist, frag vor dem Zeugnis: „Welche Aufgabe aus diesem Jahr sollte ich im September noch lösen können?“ Markier sie im Heft.
 
-## Ein kleiner Ferienplan, wenn du einen willst {#sommerferien-plan}
+## Neun Wochen Sommerferien: Wann fange ich an? {#sommerferien-neun-wochen}
 
-**Such dir höchstens zwei Grundlagen aus.** Nicht „Mathe wiederholen“, sondern zum Beispiel „eine Gleichung mit Klammer lösen“. Nimm etwas, das du im neuen Schuljahr wahrscheinlich wieder brauchst. Wenn du unsicher bist, frag beim Schulstart nach.
+Wenn keine Nachprüfung ansteht, würde ich **in der achten Woche** anfangen. Hier ist ein Beispiel für Mathe und Englisch: zweimal 15 Minuten pro Woche, also **eine Stunde in den ganzen Ferien**. Das ist mein Vorschlag zum Auffrischen, keine feste Regel. Wenn nur Mathe wackelt, lass die Englischtermine weg.
+
+**Woche 1 bis 7:** Frei. Das Heft bleibt zu.
+
+**Woche 8, Montag:** Probier die markierte Matheaufgabe ohne Heft. Vergleich danach die Rechenschritte und schreib auf, wo du Hilfe gebraucht hast.
+
+**Woche 8, Donnerstag:** Erzähl auf Englisch, was du gestern gemacht hast. Wenn dir ein Verb fehlt, schau es nach und erzähl die Stelle noch einmal.
+
+**Woche 9:** Rechne am Montag eine ähnliche Aufgabe mit anderen Zahlen. Erzähl am Donnerstag von einem anderen Tag. Klappt beides ohne Hilfe, bist du fertig.
 
 ::: probieren
-**Mein Vorschlag: drei kurze Termine statt eines langen.** Die Abstände und Minuten sind nur ein Startpunkt, kein wissenschaftlich getesteter Ferienplan.
+**Montag in Woche 8:** Löse $3(x-2)=12$. Wie wirst du die Klammer los, ohne sie auszumultiplizieren?
 
-1. **Heute, etwa zehn Minuten:** Rechne eine alte Aufgabe ohne Heft, zum Beispiel: $3(x-2)=12$. Schreib auch auf, *warum* du beide Seiten durch drei teilen darfst. Vergleich erst danach mit der Lösung unter dem Kasten. Notier genau die Stelle, an der du Hilfe gebraucht hast.
-2. **In ein paar Tagen:** Rechne eine ähnliche Aufgabe mit anderen Zahlen, zum Beispiel $4(x+1)=20$. Versuch es wieder ohne Vorlage. Wenn du festhängst, lies nur den fehlenden Schritt nach und fang noch einmal selbst an.
-3. **In der nächsten Woche:** Probier eine Aufgabe, die ein bisschen anders aussieht. Bei einer Fremdsprache könntest du stattdessen einen alten Ausdruck in einem eigenen Satz benutzen. Klappt es ohne Hilfe, lass das Thema erst mal liegen.
+**Zum Vergleichen:** Teile beide Seiten durch drei. Dann steht da $x-2=4$. Addiere auf beiden Seiten zwei. Du bekommst $x=6$. Die Probe: $3(6-2)=12$.
+
+**Montag in Woche 9:** Versuch es mit $4(x+1)=20$. Setz dein Ergebnis zur Probe ein. Kommt links wirklich 20 heraus?
 :::
 
-**Lösung für die erste Aufgabe:** Teile beide Seiten durch drei: $x-2=4$. Addiere dann auf beiden Seiten zwei: $x=6$.
-
-Ferien dürfen frei bleiben. Dann probier die erste Aufgabe in der ersten Schulwoche. Fehlt dir der Einstieg, schau ein gelöstes Beispiel an und rechne danach eine ähnliche Aufgabe selbst. Wenn du wieder hängen bleibst, hilft eine konkrete Frage: „Warum darf ich hier beide Seiten durch drei teilen?“
-
-::: kurz
-- Nicht alle vergessen in den Ferien gleich viel. Ein schlechterer Testwert in einem Fach sagt nichts darüber, wie es bei dir in jedem Fach läuft.
-- Versuch eine Aufgabe ohne Vorlage, kontrollier sie und komm an einem anderen Tag mit einer ähnlichen Aufgabe zurück.
-- **Evidenz:** stark für das Abrufen und verteilte Wiederholen bei vielen Gedächtnisaufgaben (siehe [Kapitel 2](#lernmethoden)); der konkrete Ferienplan ist ein Vorschlag, kein getestetes Programm.
-- **Aufwand:** niedrig. Wenn du magst, schreib die fehlende Stelle ins [Methoden-Log](#vorlage-methoden-log).
-- **Ideal für:** eine oder zwei Grundlagen, die du im nächsten Schuljahr wieder brauchst.
+::: studie
+**Was bleibt über den Sommer hängen?** In einer österreichischen Studie schnitten die Kinder nach neun Wochen Sommerferien im Schnitt beim Kopfrechnen und in der Rechtschreibung schlechter ab als davor, beim Lesen besser. Neun Wochen nach Schulbeginn hatte die Gruppe die Rückstände im Schnitt aufgeholt [@paechter2015summer]. Untersucht wurden Kinder zwischen zehn und zwölf Jahren. Wie viel du in der HTL wiederholen solltest, lässt sich daraus nicht ablesen.
 :::
