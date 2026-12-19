@@ -420,6 +420,26 @@ def clean(node):
 
 # --------------------------------------------------------------------------- PDF
 
+def check_back_cover(doc: dict) -> None:
+    """Check the printed totals against cited entries and actual worksheet sections."""
+    counts = {"Vorlagen": 0, "Quellen": 0}
+
+    def tally(el):
+        if el["t"] != "Div":
+            return
+        ident, classes, _ = el["c"][0]
+        if "vorlage" in classes:
+            counts["Vorlagen"] += 1
+        if ident.startswith("ref-") and "csl-entry" in classes:
+            counts["Quellen"] += 1
+
+    walk(doc["blocks"], tally)
+    cover = (ROOT / "templates/cover.typ").read_text(encoding="utf-8")
+    for label, total in counts.items():
+        if f"count({total}), [{label}" not in cover:
+            warn(f"Back cover: expected {total} {label} in templates/cover.typ")
+
+
 def version_string() -> str:
     """'Stand: 4. Dezember 2026 · a1b2c3d' – date of the build plus the git commit."""
     import datetime
@@ -732,6 +752,7 @@ def main() -> None:
     md, chapters = assemble(files, table_md)
     doc = pandoc_json(pandoc, BUILD / "book.md")
     doc = prepare_ast(doc, chapters)
+    check_back_cover(doc)
     meta_src = (ROOT / "metadata.yaml").read_text(encoding="utf-8")
     meta = {}
     for k in ("title", "subtitle", "author", "disclaimer"):
