@@ -21,6 +21,7 @@ Das Buch hat diese Teile:
 - **Nachschlagen:** eine Tabelle mit allen Techniken, wie gut sie belegt sind und wie gut sie *bei dir* funktionieren.
 - **Wiederholen:** was du schon bei der Hausübung auffrischen kannst und was bis nach den Ferien warten kann.
 - **Aufholen:** wie du nach einer schlechten Schularbeit die Lücke findest, die dir gerade im Weg steht.
+- **Mündliche Prüfung:** wie ihr beim gegenseitigen Abfragen merkt, wer von euch die Antwort gegeben hat.
 - **Vorlagen:** leere Wochenpläne, Lern- und Schlafpläne, ein Methoden-Log und mehr zum Ausdrucken.
 
 Überall im Buch gibt es **Statistiken und Grafiken**. Jede Zahl hat eine Quelle, die du selbst nachlesen kannst. Wenn eine bekannte Behauptung nicht belegt ist, schreibe ich das dazu. Lieber ehrlich „wissen wir nicht“ als eine schöne Geschichte, die nicht stimmt.
@@ -45,7 +46,7 @@ Deshalb ist es so aufgebaut:
 2. **Jede Technik endet mit einem Kasten „Auf einen Blick“.** Darin steht, wie gut sie belegt ist (*stark*, *mittel*, *schwach* oder *umstritten*), wie viel Aufwand sie macht und wofür sie gut ist. Zum Wiederholen reicht oft dieser Kasten.
 3. **„Probier's aus“-Kästen** sind kleine Experimente für eine Woche. Mach immer nur *eines* gleichzeitig, sonst weißt du am Ende nicht, was gewirkt hat.
 4. **Die Nachschlagetabelle** in [Kapitel 7](#nachschlagen) listet alle Techniken des Buchs. Dort trägst du ein, was du schon getestet hast und wie gut es bei dir funktioniert hat. Wenn du nicht weiterweißt, schau dort nach, was du noch nicht ausprobiert hast.
-5. **Die Vorlagen** in [Kapitel 10](#vorlagen) sind zum Ausdrucken (oder Abzeichnen): Stundenplan, Wochenplan, Lern- und Schlafplan, Methoden-Log, Schlaftagebuch, Technik-Tester und Wochenrückblick. Dort steht nach ein paar Wochen, was *bei dir* funktioniert, und das ist am Ende wertvoller als jede Studie.
+5. **Die Vorlagen** in [Kapitel 11](#vorlagen) sind zum Ausdrucken (oder Abzeichnen): Stundenplan, Wochenplan, Lern- und Schlafplan, Methoden-Log, Schlaftagebuch, Technik-Tester und Wochenrückblick. Dort steht nach ein paar Wochen, was *bei dir* funktioniert, und das ist am Ende wertvoller als jede Studie.
 
 Mein Vorschlag für den Start ist eine einfache Schleife:
 

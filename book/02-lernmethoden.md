@@ -254,7 +254,7 @@ Eine Meta-Analyse über 28 Studien hat untersucht, was passiert, wenn man Stoff 
 3. **Lücken finden.** Wo du ins Stocken kommst oder nur „das ist halt so“ sagen kannst, hast du eine Lücke. Geh zurück ins Heft oder Buch und schließ sie.
 4. **Vereinfachen.** Mach die Erklärung kürzer und such ein Beispiel oder einen Vergleich („Spannung ist wie der Wasserdruck in einem Schlauch“).
 
-Noch besser: Erklär es wirklich jemandem. Eine Lerngruppe, in der jede:r ein Thema vorbereitet und den anderen erklärt, nutzt genau den stärksten Effekt aus der Meta-Analyse.
+Probiert das in eurer Lerngruppe aus: Jede:r bereitet ein Thema vor und erklärt es den anderen. Die dürfen nachfragen. Wie ihr euch gegenseitig abfragt, ohne die halbe Antwort zu verraten, steht in [Kapitel 10](#muendlich).
 
 ::: kurz
 **Auf einen Blick: Feynman-Methode**
@@ -413,7 +413,7 @@ Und wenn es einfach nur daliegt? 2017 behauptete eine viel zitierte Studie, dass
 
 ## Mein Lernsystem für eine Schulwoche {#lernsystem}
 
-Einzelne Methoden sind schön, aber im Alltag brauchst du ein System, das ohne viel Nachdenken läuft. So kombiniere ich die stärksten Methoden aus diesem Kapitel. Nimm es als Startpunkt und pass es an deinen Stundenplan an. Eine leere Vorlage findest du in Kapitel 10.
+Einzelne Methoden sind schön, aber im Alltag brauchst du ein System, das ohne viel Nachdenken läuft. So kombiniere ich die stärksten Methoden aus diesem Kapitel. Nimm es als Startpunkt und pass es an deinen Stundenplan an. Eine leere Vorlage findest du in [Kapitel 11](#vorlagen).
 
 **Jeden Schultag (20–40 Minuten):**
 
