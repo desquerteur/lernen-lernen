@@ -1,6 +1,6 @@
-"""Generate book/11-vorlagen.md (fill-in templates for A4 print and HTML).
+"""Generate book/12-vorlagen.md (fill-in templates for A4 print and HTML).
 
-Usage: py -I tools/gen_templates.py book/11-vorlagen.md
+Usage: py -I tools/gen_templates.py book/12-vorlagen.md
 
 Every template is a Pandoc fenced div `::: vorlage`; templates are separated by an
 empty `::: seitenumbruch` div that the build turns into a page break (print) or a
@@ -88,7 +88,7 @@ def build():
     parts.append(vorlage(
         "Zeitinventur", "vorlage-zeitinventur",
         "**06:00 bis 14:30 Uhr** · Woche vom __________\n\n"
-        "Schätz vor der Woche deine Stunden in [11.4](#vorlage-zeitinventur-auswertung). "
+        "Schätz vor der Woche deine Stunden in [12.4](#vorlage-zeitinventur-auswertung). "
         "Jede Zeile gilt ab der Uhrzeit für eine halbe Stunde. Trag gleich das Kürzel für deine "
         "Hauptbeschäftigung ein, auch wenn du zwei Dinge gleichzeitig machst ([Kapitel 5](#zeit-inventur)). "
         "**S** Schlaf · "

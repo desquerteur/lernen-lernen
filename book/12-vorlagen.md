@@ -95,7 +95,7 @@ Woche vom ________ bis ________. Erst Schule und Fixtermine eintragen, dann **Fr
 
 **06:00 bis 14:30 Uhr** · Woche vom __________
 
-Schätz vor der Woche deine Stunden in [11.4](#vorlage-zeitinventur-auswertung). Jede Zeile gilt ab der Uhrzeit für eine halbe Stunde. Trag gleich das Kürzel für deine Hauptbeschäftigung ein, auch wenn du zwei Dinge gleichzeitig machst ([Kapitel 5](#zeit-inventur)). **S** Schlaf · **Sch** Schule · **W** Schulweg · **E** Essen & Körperpflege · **L** Lernen & Hausübung · **P** Pflichten · **F** Freizeit · **H** Handy ohne Ziel
+Schätz vor der Woche deine Stunden in [12.4](#vorlage-zeitinventur-auswertung). Jede Zeile gilt ab der Uhrzeit für eine halbe Stunde. Trag gleich das Kürzel für deine Hauptbeschäftigung ein, auch wenn du zwei Dinge gleichzeitig machst ([Kapitel 5](#zeit-inventur)). **S** Schlaf · **Sch** Schule · **W** Schulweg · **E** Essen & Körperpflege · **L** Lernen & Hausübung · **P** Pflichten · **F** Freizeit · **H** Handy ohne Ziel
 
 | Zeit | Mo | Di | Mi | Do | Fr | Sa | So |
 |------------|------------|------------|------------|------------|------------|------------|------------|

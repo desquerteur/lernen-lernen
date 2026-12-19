@@ -67,7 +67,7 @@
       count(64), [Techniken in einer Nachschlagetabelle – was wirkt, wie gut belegt],
       count(13), [Diagramme aus echten Studiendaten],
       count(11), [Vorlagen zum Ausfüllen: Wochenplan, Lern- und Schlafplan, Methoden-Log],
-      count(126), [Quellen, jede nachprüfbar],
+      count(127), [Quellen, jede nachprüfbar],
     )
   ])
   #at(19mm, 210mm, label(author, back-accent))
