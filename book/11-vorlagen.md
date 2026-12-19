@@ -18,6 +18,7 @@ Ein paar Hinweise:
 | Schlaftagebuch | Zwei Wochen Schlaf beobachten | [3](#schlaftagebuch) |
 | Technik-Tester | Techniken testen und bewerten | [7](#nachschlagen) |
 | Wochenrückblick | Jeden Sonntag 15 Minuten auswerten | [5](#zeit) |
+| [Partnerblatt](#vorlage-muendlich) | Heute zu zweit, morgen allein | [10](#muendlich) |
 
 ::: seitenumbruch
 :::
@@ -338,4 +339,42 @@ Woche vom ________ bis ________
 |   |   |
 
 **Zahlen der Woche:** Lernblöcke geplant ____ / gemacht ____ · Schlaf im Schnitt ____ h · Handyzeit im Schnitt ____ h/Tag
+:::
+
+::: seitenumbruch
+:::
+
+::: vorlage
+## Mündliche Prüfung: heute zu zweit, morgen allein {#vorlage-muendlich}
+
+Fach: ____________________ · Üben am: ______________
+
+**Druckt für jeden ein Blatt einseitig aus.** Fangt unten an. Oben steht am Ende nur deine Frage für morgen.
+
+| Meine neue Frage, ohne Tipp |
+|--------------------------------------------------------------------------------|
+|   |
+|   |
+
+**Erst am Ende hier nach hinten falten.** Antworte morgen laut, bevor du das Blatt aufklappst.
+
+**Heute:** Einer fragt und wartet, ohne etwas vorzusagen. Der andere erklärt und sagt, wo er hängen bleibt. Wer erklärt hat, macht sich danach Notizen auf dem eigenen Blatt. Dann tauscht ihr die Rollen.
+
+| Unsere Runde | Meine Notizen |
+|----------------------------|---------------------------------------------------------------|
+| Erste Frage |   |
+|   |   |
+| Das konnte ich allein |   |
+|   |   |
+| Hier hing ich |   |
+| Diese Nachfrage half |   |
+
+**Ändert eine Bedingung**, wie beim Bus mit der Pause in [Kapitel 10](#muendlich). Oder fragt statt „Was heißt das?“ lieber „Woran erkennst du das in diesem Beispiel?“ Schreib deine neue Frage oben hin. Erarbeitet die Antwort zusammen. Seid ihr euch uneinig, schaut im Heft nach.
+
+| Zum Vergleichen: Antwort und Begründung |
+|--------------------------------------------------------------------------------|
+|   |
+|   |
+
+**Morgen nach dem Aufklappen:** Was fehlte noch? ____________________
 :::

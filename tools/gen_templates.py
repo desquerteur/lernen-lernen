@@ -54,7 +54,8 @@ Ein paar Hinweise:
 | Methoden-Log | Jede Lerneinheit kurz festhalten | [2](#lernmethoden) |
 | Schlaftagebuch | Zwei Wochen Schlaf beobachten | [3](#schlaftagebuch) |
 | Technik-Tester | Techniken testen und bewerten | [7](#nachschlagen) |
-| Wochenrückblick | Jeden Sonntag 15 Minuten auswerten | [5](#zeit) |"""
+| Wochenrückblick | Jeden Sonntag 15 Minuten auswerten | [5](#zeit) |
+| [Partnerblatt](#vorlage-muendlich) | Heute zu zweit, morgen allein | [10](#muendlich) |"""
 
 
 def build():
@@ -182,6 +183,23 @@ def build():
         table(["Frage", "Meine Antwort"], [9, 14], len(rows), rows)
         + "\n\n**Zahlen der Woche:** Lernblöcke geplant ____ / gemacht ____ · Schlaf im Schnitt "
         "____ h · Handyzeit im Schnitt ____ h/Tag"))
+
+    # Keep tomorrow's question above the fold, the hints and answer below it.
+    parts.append(vorlage(
+        "Mündliche Prüfung: heute zu zweit, morgen allein", "vorlage-muendlich",
+        "Fach: ____________________ · Üben am: ______________\n\n"
+        "**Druckt für jeden ein Blatt einseitig aus.** Fangt unten an. Oben steht am Ende nur deine Frage für morgen.",
+        table(["Meine neue Frage, ohne Tipp"], [1], 2)
+        + "\n\n**Erst am Ende hier nach hinten falten.** Antworte morgen laut, bevor du das Blatt aufklappst.\n\n"
+        "**Heute:** Einer fragt und wartet, ohne etwas vorzusagen. Der andere erklärt und sagt, wo er hängen bleibt. "
+        "Wer erklärt hat, macht sich danach Notizen auf dem eigenen Blatt. Dann tauscht ihr die Rollen.\n\n"
+        + table(["Unsere Runde", "Meine Notizen"], [4, 9], 6,
+                ["Erste Frage", " ", "Das konnte ich allein", " ", "Hier hing ich", "Diese Nachfrage half"])
+        + "\n\n**Ändert eine Bedingung**, wie beim Bus mit der Pause in [Kapitel 10](#muendlich). "
+        "Oder fragt statt „Was heißt das?“ lieber „Woran erkennst du das in diesem Beispiel?“ "
+        "Schreib deine neue Frage oben hin. Erarbeitet die Antwort zusammen. Seid ihr euch uneinig, schaut im Heft nach.\n\n"
+        + table(["Zum Vergleichen: Antwort und Begründung"], [1], 2)
+        + "\n\n**Morgen nach dem Aufklappen:** Was fehlte noch? ____________________"))
 
     return ("\n\n" + BREAK + "\n\n").join(parts) + "\n"
 

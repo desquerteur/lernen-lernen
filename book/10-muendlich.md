@@ -48,6 +48,6 @@ Auf die Rückseite kommt die Kontrolle: „Die Strecke bleibt gleich. Mit dem Ha
 
 Probier die Karte morgen laut, auch wenn gerade niemand Zeit hat. **Hast du von selbst angefangen, die Fahrzeiten auszurechnen?** Wenn du auch erklären kannst, warum der Halt den Schnitt drückt, mach dein Hakerl.
 
-Für die nächste Runde nehmt ihr eine Frage aus eurem eigenen Stoff. Aus „Was heißt das?“ wird „Woran erkennst du das in diesem Beispiel?“ Seid ihr euch bei der Antwort nicht einig, schaut im Heft nach. Findet ihr dort nur die Definition, nehmt beide Antworten mit in den Unterricht und fragt, welche zum Beispiel passt und warum.
+Für die nächste Runde nehmt ihr eine Frage aus eurem eigenen Stoff. Auf dem [Partnerblatt](#vorlage-muendlich) könnt ihr die Lösung nach hinten falten. Aus „Was heißt das?“ wird „Woran erkennst du das in diesem Beispiel?“ Seid ihr euch bei der Antwort nicht einig, schaut im Heft nach. Findet ihr dort nur die Definition, nehmt beide Antworten mit in den Unterricht und fragt, welche zum Beispiel passt und warum.
 
 Dahinter steckt eine Idee aus [Kapitel 2](#feynman): Bereite dich darauf vor, jemandem etwas zu erklären, der nachfragen darf. In den Studien, die Keiichi Kobayashi zusammengefasst hat, lernten die Erklärenden im Schnitt mehr, wenn ihr Gegenüber mitreden konnte [@kobayashi2019teaching]. Die Runde mit dem Bus ist mein Vorschlag zum Ausprobieren.
