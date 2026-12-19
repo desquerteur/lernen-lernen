@@ -94,7 +94,8 @@
   )
   show table.cell: set text(size: 8.5pt)
   show table.cell.where(y: 0): set text(font: sans, weight: "semibold", size: 8pt)
-  show table.cell: min-height-cells(0.95cm, (x: 6pt, y: 6pt))
+  let compact = sys.inputs.at("paper", default: "17x24") == "17x24"
+  show table.cell: min-height-cells(if compact { 8mm } else { 9.5mm }, (x: 5pt, y: if compact { 4pt } else { 6pt }))
   show figure.where(kind: table): set block(width: 100%)
   show table: set block(width: 100%)
   set par(justify: false)

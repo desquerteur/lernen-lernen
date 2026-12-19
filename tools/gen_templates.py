@@ -37,7 +37,7 @@ def vorlage(title, ident, intro, body):
 
 INTRO = """# Vorlagen zum Ausfüllen {#vorlagen}
 
-Hier sind alle Vorlagen, die im Buch vorkommen. Sie sind für **A4** gemacht: Jede Vorlage steht auf einer eigenen Seite, damit du sie einzeln ausdrucken kannst. Druck dir so viele Kopien, wie du brauchst, und heft sie in einen Ordner. Nach ein paar Monaten hast du dann dein eigenes Nachschlagewerk darüber, was *bei dir* funktioniert.
+Hier sind alle Vorlagen, die im Buch vorkommen. Sie sind für **A4** gemacht: Jede Vorlage beginnt auf einer neuen Seite. Für die Zeitinventur brauchst du beide Tageshälften und die Auswertung. Druck dir so viele Kopien, wie du brauchst, und heft sie in einen Ordner. Nach ein paar Monaten hast du dann dein eigenes Nachschlagewerk darüber, was *bei dir* funktioniert.
 
 Ein paar Hinweise:
 
@@ -78,7 +78,7 @@ def build():
         "Woche vom ________ bis ________. Erst Schule und Fixtermine eintragen, dann **Freizeit**, "
         "dann Lernblöcke mit Fach und Methode (z. B. „Mathe – gemischte Aufgaben“). "
         "Bus-Zeiten mit **B** markieren, geplanten Schlaf mit **S**.",
-        table(["Zeit"] + TAGE, [3, 5, 5, 5, 5, 5, 5, 5], len(slots), slots)
+        table(["Zeit"] + TAGE, [4, 5, 5, 5, 5, 5, 5, 5], len(slots), slots)
         + "\n\n**Wichtigste Termine dieser Woche (Tests, Abgaben):** "
         "____________________________________________"))
 
@@ -86,16 +86,25 @@ def build():
     half = [f"{h:02d}:{m:02d}" for h in range(6, 23) for m in (0, 30)]
     parts.append(vorlage(
         "Zeitinventur", "vorlage-zeitinventur",
-        "Eine normale Schulwoche lang **jede halbe Stunde** eintragen, zeitnah und nicht abends "
-        "aus dem Gedächtnis (siehe [Kapitel 5](#zeit-inventur)). Kürzel: **S** Schlaf · "
+        "**06:00 bis 14:30 Uhr** · Woche vom __________\n\n"
+        "Schätz vor der Woche deine Stunden in [11.4](#vorlage-zeitinventur-auswertung). "
+        "Jede Zeile gilt ab der Uhrzeit für eine halbe Stunde. Trag gleich das Kürzel für deine "
+        "Hauptbeschäftigung ein, auch wenn du zwei Dinge gleichzeitig machst ([Kapitel 5](#zeit-inventur)). "
+        "**S** Schlaf · "
         "**Sch** Schule · **W** Schulweg · **E** Essen & Körperpflege · **L** Lernen & Hausübung · "
         "**P** Pflichten · **F** Freizeit · **H** Handy ohne Ziel",
-        table(["Zeit"] + TAGE, [3, 4, 4, 4, 4, 4, 4, 4], len(half), half)))
+        table(["Zeit"] + TAGE, [4] * 8, 17, half[:17])
+        + "\n\n" + BREAK + "\n\n**Zeitinventur · 14:30 bis 23:00 Uhr** · Woche vom __________\n\n"
+        + table(["Zeit"] + TAGE, [4] * 8, 17, half[17:])
+        + "\n\n**23:00 bis 06:00 Uhr:** Notier auf einem Extrablatt für jede Nacht ab Montag "
+        "Kürzel und Dauer, z. B. Mo auf Di: H 0,5 h, S 6,5 h. Zusammen sind das sieben Stunden."))
     kategorien = ["Schlaf", "Schule", "Schulweg", "Essen & Körperpflege", "Lernen & Hausübung",
                   "Pflichten", "Freizeit", "Handy ohne Ziel", "**Summe**"]
     parts.append(vorlage(
         "Zeitinventur: Auswertung", "vorlage-zeitinventur-auswertung",
-        "Am Sonntag zusammenzählen (ein Kästchen = 0,5 Stunden). Eine Woche hat 168 Stunden.",
+        "Zähl für jede Kategorie die Kästchen beider Tabellen (je 0,5 Stunden). "
+        "Addiere die Nachtstunden vom Extrablatt zur passenden Zeile: S zu Schlaf, H zu Handy. "
+        "Kommst du nicht auf 168 Stunden? Prüf, ob etwas fehlt oder doppelt zählt.",
         table(["Kategorie", "Geschätzt (vorher)", "Gemessen", "Überraschung?"], [7, 5, 5, 11],
               len(kategorien), kategorien)
         + "\n\n**Die eine Sache, die ich nächste Woche ändere:** "
@@ -121,7 +130,7 @@ def build():
         "Nach jeder Lerneinheit eine Zeile, das dauert 20 Sekunden. **Wie gut:** 1 = hat nichts "
         "gebracht, 5 = saß danach richtig gut. Am besten am nächsten Tag kurz selbst abfragen und "
         "dann bewerten.",
-        table(["Datum", "Methode", "Fach", "Min.", "Wie gut 1–5", "Notizen"], [4, 8, 5, 3, 4, 12], 22)))
+        table(["Datum", "Methode", "Fach", "Min.", "Wie gut 1–5", "Notizen"], [4, 8, 5, 3, 4, 12], 16)))
 
     # 6 Schlaftagebuch, two weeks
     fragen = ["Ins Bett gegangen (Uhrzeit)", "Licht aus (Uhrzeit)", "Bis zum Einschlafen (ca. Min.)",
@@ -164,7 +173,7 @@ def build():
     ]
     rows = []
     for q in fragen_rb:
-        rows += [q, " ", " "]
+        rows += [q, " "]
     parts.append(vorlage(
         "Wochenrückblick", "vorlage-wochenrueckblick",
         "Jeden Sonntag 15 bis 20 Minuten, direkt bevor du den neuen Wochenplan machst (siehe "

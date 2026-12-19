@@ -79,7 +79,7 @@ All fonts are bundled in `fonts/` (SIL Open Font License, licence files next to 
 | Margins | 20 mm left/right, 24 mm top, 22 mm bottom | 28 / 28 / 28 / 26 mm |
 | Text width | 130 mm (≈ 75 characters) | 154 mm |
 
-Why 17×24: a common nonfiction book format, and on screens it is close to a tablet's aspect ratio. The A4 file is for printing at home, especially the templates in chapter 8.
+Why 17×24: a common nonfiction book format, and on screens it is close to a tablet's aspect ratio. The A4 file is for printing at home, especially the templates at the end of the book.
 
 Web: sticky top bar 3.5 rem; sidebar 18 rem (off-canvas below 64 rem viewport width); text column max 40 rem; content padding 2.5 rem/2 rem (1.75 rem/1.15 rem on mobile).
 
@@ -103,7 +103,7 @@ The 347.1 × 240 mm trim-only master uses a 170 mm back, 7.1 mm reference spine 
 
 - Normal tables: rules above and below the table in ink 0.8 pt, header in Sans Semibold, zebra rows, no vertical lines, cells left-aligned unless the Markdown says otherwise.
 - Lookup table (`::: technik`, generated): 7.8 pt, rows at least 0.85 cm, a hairline under each row, columns Technik 30 % · Wofür 30 % · Evidenz 11 % · Aufwand 12 % · Mein Ergebnis 19 % (empty, for writing).
-- Templates (`::: vorlage`): each one starts on a new page. Full grid in `rule-dark` 0.5 pt, body rows at least 0.95 cm, the header row filled in zebra, ragged-right text. Writing lines (`::: {.linien n=8}`) are 0.85 cm apart.
+- Templates (`::: vorlage`): each one starts on a new page. Full grid in `rule-dark` 0.5 pt, body rows at least 9.5 mm on A4 or 8 mm at 170 × 240 mm (5 pt horizontal cell padding, 6 pt vertical on A4 and 4 pt vertical at reading size); time inventory split at 14:30, the header row filled in zebra, ragged-right text. Writing lines (`::: {.linien n=8}`) are 0.85 cm apart.
 
 ## Web specifics
 

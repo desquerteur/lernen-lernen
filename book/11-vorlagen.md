@@ -1,6 +1,6 @@
 # Vorlagen zum Ausfüllen {#vorlagen}
 
-Hier sind alle Vorlagen, die im Buch vorkommen. Sie sind für **A4** gemacht: Jede Vorlage steht auf einer eigenen Seite, damit du sie einzeln ausdrucken kannst. Druck dir so viele Kopien, wie du brauchst, und heft sie in einen Ordner. Nach ein paar Monaten hast du dann dein eigenes Nachschlagewerk darüber, was *bei dir* funktioniert.
+Hier sind alle Vorlagen, die im Buch vorkommen. Sie sind für **A4** gemacht: Jede Vorlage beginnt auf einer neuen Seite. Für die Zeitinventur brauchst du beide Tageshälften und die Auswertung. Druck dir so viele Kopien, wie du brauchst, und heft sie in einen Ordner. Nach ein paar Monaten hast du dann dein eigenes Nachschlagewerk darüber, was *bei dir* funktioniert.
 
 Ein paar Hinweise:
 
@@ -64,7 +64,7 @@ Schuljahr: ______________ · Halbjahr: ______
 Woche vom ________ bis ________. Erst Schule und Fixtermine eintragen, dann **Freizeit**, dann Lernblöcke mit Fach und Methode (z. B. „Mathe – gemischte Aufgaben“). Bus-Zeiten mit **B** markieren, geplanten Schlaf mit **S**.
 
 | Zeit | Mo | Di | Mi | Do | Fr | Sa | So |
-|---------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
+|------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
 | 06:00 |   |   |   |   |   |   |   |
 | 07:00 |   |   |   |   |   |   |   |
 | 08:00 |   |   |   |   |   |   |   |
@@ -92,10 +92,12 @@ Woche vom ________ bis ________. Erst Schule und Fixtermine eintragen, dann **Fr
 ::: vorlage
 ## Zeitinventur {#vorlage-zeitinventur}
 
-Eine normale Schulwoche lang **jede halbe Stunde** eintragen, zeitnah und nicht abends aus dem Gedächtnis (siehe [Kapitel 5](#zeit-inventur)). Kürzel: **S** Schlaf · **Sch** Schule · **W** Schulweg · **E** Essen & Körperpflege · **L** Lernen & Hausübung · **P** Pflichten · **F** Freizeit · **H** Handy ohne Ziel
+**06:00 bis 14:30 Uhr** · Woche vom __________
+
+Schätz vor der Woche deine Stunden in [11.4](#vorlage-zeitinventur-auswertung). Jede Zeile gilt ab der Uhrzeit für eine halbe Stunde. Trag gleich das Kürzel für deine Hauptbeschäftigung ein, auch wenn du zwei Dinge gleichzeitig machst ([Kapitel 5](#zeit-inventur)). **S** Schlaf · **Sch** Schule · **W** Schulweg · **E** Essen & Körperpflege · **L** Lernen & Hausübung · **P** Pflichten · **F** Freizeit · **H** Handy ohne Ziel
 
 | Zeit | Mo | Di | Mi | Do | Fr | Sa | So |
-|---------|------------|------------|------------|------------|------------|------------|------------|
+|------------|------------|------------|------------|------------|------------|------------|------------|
 | 06:00 |   |   |   |   |   |   |   |
 | 06:30 |   |   |   |   |   |   |   |
 | 07:00 |   |   |   |   |   |   |   |
@@ -113,6 +115,14 @@ Eine normale Schulwoche lang **jede halbe Stunde** eintragen, zeitnah und nicht 
 | 13:00 |   |   |   |   |   |   |   |
 | 13:30 |   |   |   |   |   |   |   |
 | 14:00 |   |   |   |   |   |   |   |
+
+::: seitenumbruch
+:::
+
+**Zeitinventur · 14:30 bis 23:00 Uhr** · Woche vom __________
+
+| Zeit | Mo | Di | Mi | Do | Fr | Sa | So |
+|------------|------------|------------|------------|------------|------------|------------|------------|
 | 14:30 |   |   |   |   |   |   |   |
 | 15:00 |   |   |   |   |   |   |   |
 | 15:30 |   |   |   |   |   |   |   |
@@ -130,6 +140,8 @@ Eine normale Schulwoche lang **jede halbe Stunde** eintragen, zeitnah und nicht 
 | 21:30 |   |   |   |   |   |   |   |
 | 22:00 |   |   |   |   |   |   |   |
 | 22:30 |   |   |   |   |   |   |   |
+
+**23:00 bis 06:00 Uhr:** Notier auf einem Extrablatt für jede Nacht ab Montag Kürzel und Dauer, z. B. Mo auf Di: H 0,5 h, S 6,5 h. Zusammen sind das sieben Stunden.
 :::
 
 ::: seitenumbruch
@@ -138,7 +150,7 @@ Eine normale Schulwoche lang **jede halbe Stunde** eintragen, zeitnah und nicht 
 ::: vorlage
 ## Zeitinventur: Auswertung {#vorlage-zeitinventur-auswertung}
 
-Am Sonntag zusammenzählen (ein Kästchen = 0,5 Stunden). Eine Woche hat 168 Stunden.
+Zähl für jede Kategorie die Kästchen beider Tabellen (je 0,5 Stunden). Addiere die Nachtstunden vom Extrablatt zur passenden Zeile: S zu Schlaf, H zu Handy. Kommst du nicht auf 168 Stunden? Prüf, ob etwas fehlt oder doppelt zählt.
 
 | Kategorie | Geschätzt (vorher) | Gemessen | Überraschung? |
 |---------------------|---------------|---------------|---------------------------------|
@@ -198,12 +210,6 @@ Nach jeder Lerneinheit eine Zeile, das dauert 20 Sekunden. **Wie gut:** 1 = hat 
 
 | Datum | Methode | Fach | Min. | Wie gut 1–5 | Notizen |
 |------------|------------------------|---------------|---------|------------|------------------------------------|
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
@@ -322,18 +328,13 @@ Woche vom ________ bis ________
 |------------------------------------|--------------------------------------------------------|
 | **1. Was hat funktioniert?** Welche Lernblöcke habe ich wirklich gemacht? Welche Methode hat sich gut angefühlt? |   |
 |   |   |
-|   |   |
 | **2. Was nicht?** Wo habe ich aufgeschoben, und woran lag es? |   |
-|   |   |
 |   |   |
 | **3. Wie habe ich geschlafen?** Schlafdauer im Schnitt, Bus-Schlaf, Müdigkeit am Vormittag. |   |
 |   |   |
-|   |   |
 | **4. Hatte ich genug Freizeit?** Wenn nein: War der Plan zu voll oder hat das Handy gefressen? |   |
 |   |   |
-|   |   |
 | **5. Was ändere ich nächste Woche?** *Eine* Sache, nicht fünf. |   |
-|   |   |
 |   |   |
 
 **Zahlen der Woche:** Lernblöcke geplant ____ / gemacht ____ · Schlaf im Schnitt ____ h · Handyzeit im Schnitt ____ h/Tag

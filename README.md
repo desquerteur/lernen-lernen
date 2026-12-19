@@ -88,7 +88,7 @@ In addition to the divs in CONTRIBUTING.md (`kurz`, `probieren`, `studie`, `acht
 
 | Syntax | PDF | Web |
 |---|---|---|
-| `::: vorlage` … `:::` | starts a new page, full-width ruled tables, rows ≥ 0.95 cm | dashed frame, tall cells, "Nur diese Vorlage drucken" button, own page when printed |
+| `::: vorlage` … `:::` | starts a new page, full-width ruled tables, rows ≥ 9.5 mm on A4 and ≥ 8 mm at reading size | dashed frame, tall cells, "Nur diese Vorlage drucken" button, own page when printed |
 | `::: {.vorlage zeilen=12}` | pads every table inside to 12 body rows | same |
 | `::: {.linien n=8}` `:::` | 8 ruled writing lines | same |
 | `::: seitenumbruch` `:::` | page break | page break when printed |

@@ -15,7 +15,7 @@ Bevor du deine Zeit planst, musst du wissen, wo sie hingeht. Die meisten schätz
 So machst du eine Zeitinventur:
 
 1. Nimm dir **eine normale Schulwoche** vor, keine Woche mit Schularbeit oder Ferien.
-2. Schreib **jede halbe Stunde** auf, was du gemacht hast. Ein Zettel, eine Notiz-App oder die Wochenplan-Vorlage am Ende des Buches reichen. Wichtig ist, dass du es *zeitnah* machst und nicht abends aus dem Gedächtnis.
+2. Schreib **jede halbe Stunde** auf, was du gemacht hast. Ein Zettel, eine Notiz-App oder die [Vorlage für die Zeitinventur](#vorlage-zeitinventur) reichen. Wichtig ist, dass du es *zeitnah* machst und nicht abends aus dem Gedächtnis.
 3. Verwende wenige Kategorien: **Schlaf, Schule, Schulweg, Essen & Körperpflege, Lernen & Hausübung, Pflichten, Freizeit, Handy ohne Ziel.**
 4. Am Sonntag zählst du zusammen.
 
