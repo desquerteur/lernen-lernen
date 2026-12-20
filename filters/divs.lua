@@ -8,6 +8,7 @@ Supported divs (see README.md):
       attribute zeilen=N pads every table inside to N body rows
   ::: {.linien n=8}      N ruled writing lines
   ::: seitenumbruch      page break (PDF) / print page break (web)
+  ::: feedback           centred QR code and short link
   ::: technik            wrapper build.py puts around the lookup tables
 ]]
 
@@ -135,6 +136,13 @@ function Div(div)
     end
     div.classes = { "vorlage" }
     return div
+  end
+
+  if has(div, "feedback") and is_typst then
+    local out = { raw("#align(center)[") }
+    for _, b in ipairs(div.content) do table.insert(out, b) end
+    table.insert(out, raw("]"))
+    return out
   end
 
   if has(div, "technik") then

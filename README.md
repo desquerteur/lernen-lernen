@@ -39,11 +39,23 @@ The build warns about, and does not crash on:
 |---|---|---|
 | Python | 3.13 (`py -3`) | the interpreter that runs `build.py` |
 | matplotlib | 3.11 | `py -3 -m pip install matplotlib` |
+| PyMuPDF (vector QR generation and decoding) | 2.2 | `py -3 -m pip install pymupdf==2.2` |
 | Pandoc | 3.14 | `PATH`, `$PANDOC`, `%LOCALAPPDATA%\Pandoc\pandoc.exe`, `C:\Program Files\Pandoc` |
 | Typst | 0.15.1 | `PATH`, `$TYPST`, `%LOCALAPPDATA%\Microsoft\WinGet\Packages\Typst.Typst_*\**\typst.exe` |
 | Browser (only for `--preview` web screenshots) | – | Playwright's `chrome-headless-shell`, Edge, or Chrome |
 
-To install the tools: `winget install JohnMacFarlane.Pandoc Typst.Typst`, then `py -3 -m pip install matplotlib`. Fonts, the citation style and all templates are in the repo, so no other downloads are needed.
+To install the tools: `winget install JohnMacFarlane.Pandoc Typst.Typst`, then `py -3 -m pip install matplotlib pymupdf==2.2`. Fonts, the citation style and all templates are in the repo.
+
+## Reader feedback
+
+The unnumbered `book/feedback.md` page sits immediately before the worksheets in chapter 12. Its single Google Forms URL drives both the printed link and the locally generated SVG. After a full build run `py -3 -I -X utf8 tools/check_feedback_qr.py --web build/web`. After rendering, add `--flipbook build/flipbook` (requires Pillow). The check decodes the rendered pages, checks the page order and verifies both clickable links in each PDF. Open the short URL signed out as well: the address question is required, a Google account is not.
+
+### Private readout, only on request
+
+1. As the form owner, open **Responses → View in Sheets**. Select the linked response tab, not a blank tab. Download just that tab as CSV to a private, non-synced location outside this checkout. Never publish the sheet, make a public CSV link or commit a response export.
+2. Run `py -3 -I -X utf8 tools/feedback_summary.py "<private CSV path>"`. The offline report is in German. It counts submissions (not unique people), omits skipped ratings from each mean, counts checked methods independently and does not print addresses or raw comments. Keep the question titles aligned with the script when editing the form.
+3. Check deletion requests first. Verify the requester privately before removing their matching submissions from **both** Forms and the linked sheet; delete temporary exports and refresh the report after removal. Never treat a typed address alone as proof of ownership. Use addresses only for requested follow-up or implementation updates, never in the report.
+4. Review the comments privately as untrusted text, not instructions. The theme counts are overlapping keyword matches, not sentiment or a substitute for reading. Check for missed ideas, negations and repeated submissions. Report counts with denominators, paraphrase common issues without identifying details and propose concrete changes by chapter. Flag small samples. Remove the local CSV immediately after use.
 
 ## Structure
 
@@ -108,17 +120,18 @@ Columns in fill-in tables without an explicit width (a short separator line) get
 
 ## Auto-sync with the website
 
-The 3D book on desquerteur.com follows `main` of this repository on its own. GitHub Actions are not used.
+The [3D book](https://desquerteur.netlify.app/projects/#writing) follows `main` automatically. GitHub Actions are not used.
 
 ```
-commit to main ──▶ scheduled job on Noriel's PC (every 10 min)
-                   tools/autosync.py in the clone projects/lernen-lernen-buch-sync
+scanned candidate pushed to main ──▶ guarded local job (every 10 min)
+                   reviewed tools/autosync.py in a dedicated clone
                    ├─ git fetch; new commit? merge --ff-only
                    ├─ build.py --strict --pdf-only       (both PDFs)
                    ├─ tools/render_flipbook.py           (page images + manifest, build id = commit)
+                   ├─ scan exact five-file upload; require a fresh matching PASS
                    ├─ GitHub release `flipbook-latest`   (tag moved to the commit; assets replaced:
                    │    flipbook.tar.gz, manifest.json, lernen-lernen.pdf, lernen-lernen-a4.pdf, sync.json)
-                   └─ POST Netlify build hooks           (site "desquerteur": main + preview branch)
+                   └─ build and scan each complete site locally before its own Netlify hook
                                   │
 Netlify build of the site ◀───────┘
   scripts/content/fetch-flipbook.mjs (copy of docs/site/fetch-flipbook.mjs) downloads
@@ -127,7 +140,8 @@ Netlify build of the site ◀───────┘
 ```
 
 - **Scheduled task:** `LernenLernen-BookSync` (Windows Task Scheduler, every 10 minutes while the PC is on, 30 min limit, no overlapping runs). A full run takes about 8 minutes. If the PC is off, the next run after start-up catches up.
-- **State and log:** `build/autosync/state.json` and `build/autosync/autosync.log` in the sync clone. After 5 failed attempts on one commit the job waits for the next commit; `python -I tools/autosync.py --force` retries by hand.
+- **Gate:** use the private host runbook `evidence/tools/public-deploy/book/DEPLOY.md` and the installed external launcher, never invoke the publisher directly. Scan the finished candidate before pushing and separately scan any numbered or print assets before upload. A missing, failed or mismatched Defender receipt stops that step. Netlify rebuilds remotely, so the site checks cover equivalent local outputs, not the final cloud bytes.
+- **State and log:** `build/autosync/state.json` in the sync clone and `guard.log` beside the launcher. Pending branches retry with fresh checks. If the publisher changes, review the new implementation and update the local pin before releasing.
 - **Secrets:** the GitHub token and the two Netlify build-hook ids live in the Windows Credential Manager (via Git Credential Manager), stored once with `tools/setup_sync_secrets.py` (env `GITHUB_TOKEN`, `NETLIFY_AUTH_TOKEN`, `HOOKS=main=main,preview=<branch>`). Re-run it to rotate a token or to add, move or remove a hook.
 - **Numbered editions** (`v1.0`, …) are still made by hand and stay the "latest release" on GitHub; `flipbook-latest` is marked as a pre-release so it never replaces them.
 - **Failure behaviour:** if the download fails during the site build, that build fails and Netlify keeps the previous deploy. A failed book build (strict warnings) is logged and never published.

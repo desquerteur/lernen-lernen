@@ -3,7 +3,7 @@
 Single source of truth for colours, fonts, sizes and spacing. Change a value here first, then in the file named next to it:
 PDF → `templates/lib.typ`, web → `web/style.css`, charts → `charts/style.py`.
 
-Interior: no illustrations, icons, emoji or photos; the only images are data charts. The author-approved cover is the sole exception, with an abstract orbit drawn as vectors. The interior accent is blue; the four callout colours are used only for callouts.
+Interior: data charts and one functional QR code only. No illustrations, icons, emoji or photos. The author-approved cover uses an abstract orbit drawn as vectors. The interior accent is blue; the four callout colours are used only for callouts.
 
 ## Colours
 
@@ -43,6 +43,12 @@ Box: 2.5 pt (PDF) / 3 px (web) left border in the colour, fill, right corners ro
 | warn | `#c2410c` | warnings |
 
 Charts always have a white background; in the web dark mode they sit on a white card with 0.5 rem padding.
+
+### Reader feedback
+
+The unnumbered feedback page goes immediately before the worksheets, with the same chapter heading and body styles. The last block centres a 48 mm square QR code above its clickable short URL, using normal paragraph spacing. On narrow screens the code scales down to the text width. Preserve solid black modules and a white background including a four-module quiet zone in both colour schemes and in print. No caption, figure number, or chart styling.
+
+The single Google Forms autolink in `book/feedback.md` supplies both links and the encoded value. Each build regenerates `build/feedback.svg` locally with PyMuPDF, including builds that skip charts. Check the URL by decoding both final PDFs, the web SVG and all three rendered flipbook sizes before release: `py -3 -I tools/check_feedback_qr.py --web build/web --flipbook build/flipbook`. Check the web and flipbook outputs separately if they live in different builds.
 
 ## Fonts
 

@@ -193,6 +193,9 @@ hr { border: 0; border-top: 1px solid var(--rule-dark); width: 30%; margin: 2rem
 .callout p, .callout ul, .callout ol { margin-bottom: 0.6rem; }
 
 /* ---------- Figures ---------- */
+.feedback { text-align: center; break-inside: avoid; overflow-wrap: anywhere; }
+.feedback img { display: block; width: 48mm; max-width: 100%; height: auto; margin: 0 auto; }
+
 figure { margin: 2rem 0; }
 figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; background: #fff; border-radius: var(--radius); }
 :root[data-theme="dark"] figure img { padding: 0.5rem; }

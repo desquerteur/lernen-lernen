@@ -116,7 +116,35 @@ def chapter_files(use_fixtures: bool) -> list[Path]:
     if use_fixtures:
         for p in sorted(FIXTURES.glob("[0-9][0-9]-*.md")):
             files.setdefault(p.name[:2], p)
-    return [files[k] for k in sorted(files)]
+    ordered = []
+    for key in sorted(files):
+        if files[key].name.endswith("-vorlagen.md"):
+            ordered.append(BOOK / "feedback.md")
+        ordered.append(files[key])
+    return ordered
+
+
+def feedback_page(text: str) -> str:
+    """Encode the printed autolink locally; keep the code out of the figure counter."""
+    from pymupdf import Pixmap, mupdf
+
+    urls = re.findall(r"^<(https://forms\.gle/[a-zA-Z0-9_-]+)>$", text, re.M)
+    if len(urls) != 1:
+        raise ValueError("feedback.md needs one Google Forms short autolink")
+    url = urls[0]
+    # One greyscale sample per module, including the white quiet zone.
+    qr = Pixmap("raw", mupdf.fz_new_barcode_pixmap(mupdf.FZ_BARCODE_QRCODE, url, 1, 2, 1, 0))
+    n = qr.width
+    rows = qr.samples
+    runs = []
+    for y in range(n):
+        for run in re.finditer(rb"\x00+", rows[y * n:(y + 1) * n]):
+            runs.append(f"M{run.start()} {y}H{run.end()}v1H{run.start()}Z")
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{n}" height="{n}" viewBox="0 0 {n} {n}">'
+           f'<rect width="{n}" height="{n}" fill="white"/><path d="{"".join(runs)}"/></svg>')
+    (BUILD / "feedback.svg").write_text(svg, encoding="utf-8")
+    code = f"[![Zum Feedbackformular](build/feedback.svg){{width=48mm}}]({url})"
+    return text.replace(f"<{url}>", f"{code}\n\n<{url}>")
 
 
 def first_heading(text: str) -> tuple[str, str]:
@@ -215,6 +243,8 @@ def assemble(files: list[Path], table_md: str) -> tuple[str, list[dict]]:
     has_marker = False
     for p in files:
         text = p.read_text(encoding="utf-8")
+        if p.name == "feedback.md":
+            text = feedback_page(text)
         n1 = level1_count(text)
         if n1 != 1:
             warn(f"{p.name}: expected exactly one '# ' chapter heading, found {n1}")
