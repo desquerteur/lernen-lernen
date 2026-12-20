@@ -1,12 +1,10 @@
 # Vorlagen zum Ausfüllen {#vorlagen}
 
-Hier sind alle Vorlagen, die im Buch vorkommen. Sie sind für **A4** gemacht: Jede Vorlage beginnt auf einer neuen Seite. Für die Zeitinventur brauchst du beide Tageshälften und die Auswertung. Druck dir so viele Kopien, wie du brauchst, und heft sie in einen Ordner. Nach ein paar Monaten hast du dann dein eigenes Nachschlagewerk darüber, was *bei dir* funktioniert.
-
-Ein paar Hinweise:
+Such dir eine Vorlage aus. Die Zahl rechts nennt das passende Kapitel. Zum Drucken nimm die **A4-Version**. Für die Zeitinventur brauchst du drei Seiten: beide Tageshälften und die Auswertung.
 
 - **Mit Bleistift ausfüllen.** Pläne ändern sich, und das ist gut so.
-- **Kein Drucker?** Die Tabellen lassen sich schnell in ein Heft abzeichnen oder aus der Web-Version in eine Tabellenkalkulation kopieren.
-- **Alles gehört in einen Ordner:** Stundenplan, Wochenplan und Lern- und Schlafplan vorne, die Logs und Tagebücher dahinter. So findest du alles wieder, wenn du nachschauen willst, welche Methode im letzten Halbjahr gut funktioniert hat.
+- **Kein Drucker?** Zeichne die Tabelle ins Heft oder kopier sie aus der Web-Version in eine Tabellenkalkulation.
+- **Im Ordner:** Pläne nach vorne, Logs und Tagebücher dahinter.
 
 | Vorlage | Wofür | Kapitel |
 |---|---|---|

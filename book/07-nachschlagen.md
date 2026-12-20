@@ -32,9 +32,7 @@ Wichtig: **„Schwach“ heißt nicht „wirkt nicht“.** Es heißt, dass die F
 
 ## Wie du die richtige Technik findest {#technik-finden}
 
-Du musst nicht alle Techniken ausprobieren. Ehrlich gesagt solltest du das auch gar nicht: Wer zehn Sachen gleichzeitig ändert, hält keine davon durch und weiß am Ende nicht, was gewirkt hat.
-
-So gehst du vor:
+Wenn du zehn Dinge auf einmal änderst, weißt du nachher nicht, was geholfen hat. Ich würd so anfangen:
 
 1. **Such dein Problem in der Spalte „Wofür“.** Du vergisst Vokabeln nach einer Woche? Du kannst abends nicht einschlafen? Du bist in der ersten Stunde immer müde? Markier die Zeilen, die passen.
 2. **Sortier nach Evidenz und Aufwand.** Fang mit dem an, was **stark belegt** und **wenig Aufwand** ist. Das bringt am meisten für am wenigsten Mühe.
@@ -60,9 +58,7 @@ Wenn du noch nicht weißt, wo du anfangen sollst, hier meine Empfehlung für die
 
 ## Die Spalte „Mein Ergebnis“ {#mein-ergebnis}
 
-Die wichtigste Spalte der Tabelle ist die, die noch leer ist. Studien sagen dir, was bei *vielen* funktioniert. Die Spalte „Mein Ergebnis“ sagt dir, was bei *dir* funktioniert, und nach ein paar Monaten weißt du darüber mehr als jedes Buch.
-
-Bewerte jede Technik, die du mindestens eine Woche ausprobiert hast, mit einer Zahl von 1 bis 5:
+Studien zeigen, was bei *vielen* funktioniert. Was klappt *bei dir*? Gib der Technik nach mindestens einer Woche eine Note von 1 bis 5. Hier ist **5 die beste Note**.
 
 | Note | Bedeutung |
 |---|---|
@@ -72,16 +68,14 @@ Bewerte jede Technik, die du mindestens eine Woche ausprobiert hast, mit einer Z
 | 2 | Eher mühsam, kaum Nutzen. |
 | 1 | Hat nicht funktioniert oder geschadet. Gestrichen. |
 
-Ein paar Tipps, damit deine Bewertung ehrlich wird:
+- **Bewerte das Ergebnis, nicht das Gefühl.** Schau ins Methoden-Log oder ins Schlaftagebuch. Wusstest du beim Test mehr? Warst du in der ersten Stunde wacher? Abfragen kann sich mühsam anfühlen und trotzdem helfen (siehe [Kapitel 1](#erwuenschte-schwierigkeiten)).
+- **Schreib das Datum dazu.** Wenn sich dein Stundenplan ändert, lohnt sich vielleicht ein zweiter Versuch.
+- **Eine 3 ist auch ein Ergebnis.** Die Zeit kannst du dir sparen.
 
-- **Bewerte nach dem Ergebnis, nicht nach dem Gefühl.** Viele gute Lernmethoden fühlen sich *anstrengender* an als schlechte (siehe [Kapitel 1](#erwuenschte-schwierigkeiten)). Frag dich: Wusste ich beim Test mehr? Bin ich schneller eingeschlafen? War ich in der ersten Stunde wacher? Am besten schaust du in dein Methoden-Log oder Schlaftagebuch statt in dein Gedächtnis.
-- **Schreib das Datum dazu.** Eine Technik, die im Oktober nichts gebracht hat, kann im Februar funktionieren, wenn sich dein Stundenplan oder dein Schlaf geändert hat.
-- **Eine 3 ist auch ein Ergebnis.** Nicht jede Technik muss ein Treffer sein. Eine 3 heißt: Diese Zeit kannst du dir sparen.
-
-Die Tabelle gibt es auch als Druckversion mit leerer Spalte. Am besten druckst du sie einmal aus, klebst sie in deinen Ordner oder neben den Schreibtisch und trägst mit Bleistift ein. Wer lieber digital arbeitet, kann sie aus der Web-Version kopieren.
+Druck die Tabelle aus und trag deine Noten mit Bleistift ein. Oder kopier sie aus der Web-Version.
 
 ::: achtung
-Die Evidenz-Stufen sind meine eigene Einschätzung auf Basis der Quellen, die in den jeweiligen Kapiteln stehen. Andere Autoren würden manche Technik vielleicht eine Stufe höher oder niedriger einordnen. Die Quellen stehen bei jeder Technik im Kapitel und im Literaturverzeichnis, sodass du selbst nachlesen kannst.
+Die Evidenz-Stufen sind meine Einschätzung. Die Studien dazu findest du im jeweiligen Kapitel und im Literaturverzeichnis.
 :::
 
 ## Die Tabelle {#technik-tabelle}
