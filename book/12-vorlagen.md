@@ -10,14 +10,14 @@ Ein paar Hinweise:
 
 | Vorlage | Wofür | Kapitel |
 |---|---|---|
-| Stundenplan | Fixe Termine der Woche | – |
-| Wochenplan | Lernblöcke, Freizeit und Termine planen | [5](#zeit) |
-| Zeitinventur | Eine Woche lang mitschreiben, wo die Zeit hingeht | [5](#zeit-inventur) |
-| Lern- und Schlafplan | Schlafzeiten, Bus und Lernblöcke pro Tag | [3](#schlaf), [4](#bus) |
-| Methoden-Log | Jede Lerneinheit kurz festhalten | [2](#lernmethoden) |
-| Schlaftagebuch | Zwei Wochen Schlaf beobachten | [3](#schlaftagebuch) |
-| Technik-Tester | Techniken testen und bewerten | [7](#nachschlagen) |
-| Wochenrückblick | Jeden Sonntag 15 Minuten auswerten | [5](#zeit) |
+| [Stundenplan](#vorlage-stundenplan) | Fixe Termine der Woche | – |
+| [Wochenplan](#vorlage-wochenplan) | Lernblöcke, Freizeit und Termine planen | [5](#zeit) |
+| [Zeitinventur](#vorlage-zeitinventur) | [Vorher schätzen](#vorlage-zeitinventur-auswertung), eine Woche mitschreiben, dann zur [Auswertung](#vorlage-zeitinventur-auswertung) | [5](#zeit-inventur) |
+| [Lern- und Schlafplan](#vorlage-lern-schlafplan) | Schlafzeiten, Bus und Lernblöcke pro Tag | [3](#schlaf), [4](#bus) |
+| [Methoden-Log](#vorlage-methoden-log) | Jede Lerneinheit kurz festhalten | [2](#lernmethoden) |
+| Schlaftagebuch | [Woche 1](#vorlage-schlaftagebuch-1): beobachten. [Woche 2](#vorlage-schlaftagebuch-2): eine Sache ändern. | [3](#schlaftagebuch) |
+| [Technik-Tester](#vorlage-technik-tester) | Techniken testen und bewerten | [7](#technik-tabelle) |
+| [Wochenrückblick](#vorlage-wochenrueckblick) | Jeden Sonntag 15 Minuten auswerten | [5](#zeit) |
 | [Partnerblatt](#vorlage-muendlich) | Heute zu zweit, morgen allein | [10](#muendlich) |
 
 ::: seitenumbruch
@@ -293,7 +293,7 @@ Datum Montag: __________
 ::: vorlage
 ## Technik-Tester {#vorlage-technik-tester}
 
-Eine Technik pro Zeile, **eine neue pro Woche**. Die Techniken findest du in der Nachschlagetabelle ([Kapitel 7](#nachschlagen)). **Ergebnis:** 5 = bleibt fix, 4 = behalte ich, 3 = kein Unterschied, 2 = kaum Nutzen, 1 = gestrichen. Trag das Ergebnis auch in die Spalte „Mein Ergebnis“ der Tabelle ein.
+Eine Technik pro Zeile, **eine neue pro Woche**. Die Techniken findest du in der [Nachschlagetabelle (Kapitel 7)](#technik-tabelle). **Ergebnis:** 5 = bleibt fix, 4 = behalte ich, 3 = kein Unterschied, 2 = kaum Nutzen, 1 = gestrichen. Trag das Ergebnis auch in die Spalte „Mein Ergebnis“ der Tabelle ein.
 
 | Technik | Kap. | Getestet von – bis | Woran gemessen | Ergebnis 1–5 | Bleibt? |
 |------------------------------|------|------------------|---------------------------|------------|---------|
